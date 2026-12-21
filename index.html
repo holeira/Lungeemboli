@@ -92,6 +92,62 @@
   .ressurs .kilde { display:block; font-size:.78rem; color:#64748b; margin-top:.2rem; }
   footer { background:var(--blå); color:rgba(255,255,255,.78); text-align:center; padding:1.4rem; font-size:.82rem; }
   footer a { color:#fff; }
+  .kildebar { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.55rem .75rem; margin:.8rem 0 1rem; font-size:.84rem; }
+  .kb-tit { font-weight:700; color:var(--blå); }
+  .kb { background:#eef2f7; border-radius:999px; padding:.15rem .65rem; color:#334155; text-decoration:none; }
+  a.kb { background:var(--lyseblå); color:var(--mellomblå); font-weight:600; }
+  a.kb:hover { text-decoration:underline; }
+  a.kb-intern { background:var(--mellomblå); color:#fff; }
+  .kb-sep { flex-basis:0; width:1px; height:1.2rem; background:var(--kant); margin:0 .2rem; }
+  .fs-skjema { margin-top:.4rem; }
+  .fs-skjema label { display:flex; gap:.35rem; align-items:flex-start; font-size:.8rem; margin:.15rem 0; cursor:pointer; }
+  .fs-skjema label i { margin-left:auto; font-style:normal; color:#64748b; padding-left:.3rem; }
+  .fs-skjema input[type=checkbox] { margin-top:.15rem; }
+  .fs-inp { justify-content:space-between; align-items:center !important; }
+  .fs-inp input { font:inherit; font-size:16px; width:5.5rem; padding:.15rem .3rem; border:1px solid #cbd5e1; border-radius:4px; }
+  .fs-res { margin-top:.35rem; background:var(--lyseblå); border-radius:5px; padding:.3rem .45rem; font-size:.8rem; font-weight:600; color:var(--blå); }
+  .fs-res.neg { background:#dcfce7; color:var(--grønn); } .fs-res.pos { background:#fee2e2; color:#991b1b; }
+  /* flytskjema */
+  .prikk { display:inline-block; width:.6rem; height:.6rem; border-radius:50%; background:#7c3aed; vertical-align:middle; margin-left:.15rem; }
+  .fs-start { background:var(--blå); color:#fff; text-align:center; border-radius:10px; padding:.7rem 1rem; font-weight:700; font-size:1.05rem; max-width:520px; margin:0 auto; }
+  .fs-start span { display:block; font-weight:400; font-size:.82rem; opacity:.85; }
+  .fs-pil { text-align:center; color:#94a3b8; font-size:1.3rem; line-height:1.4; }
+  .fs-spor { display:grid; grid-template-columns:1fr 1.5fr 1fr; gap:.8rem; align-items:start; }
+  .fs-kol { border-radius:10px; padding:.6rem; }
+  .fs-rod { background:#fef2f2; border:2px solid #dc2626; }
+  .fs-bla { background:#eff6ff; border:2px solid var(--mellomblå); }
+  .fs-rosa { background:#fdf2f8; border:2px solid #db2777; }
+  .fs-hode { font-weight:800; text-align:center; margin-bottom:.4rem; font-size:.95rem; }
+  .fs-rod .fs-hode { color:#b91c1c; } .fs-bla .fs-hode { color:var(--blå); } .fs-rosa .fs-hode { color:#be185d; }
+  a.fs-boks { display:block; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.5rem .65rem; text-decoration:none; color:var(--grå); font-size:.84rem; line-height:1.35; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  a.fs-boks:hover, a.fs-k:hover, a.fs-slutt:hover { box-shadow:0 3px 10px rgba(0,0,0,.15); }
+  a.fs-boks strong { display:block; color:#111827; font-size:.88rem; }
+  a.fs-boks span { display:block; margin-top:.1rem; }
+  a.fs-boks span.prikk, a.fs-boks strong span.prikk { display:inline-block; margin-top:0; }
+  .nyaha { display:inline-block; background:#7c3aed; color:#fff !important; font-size:.62rem; font-weight:700; line-height:1.2; padding:.05rem .35rem; border-radius:.6rem; vertical-align:middle; margin:0 .1rem; white-space:nowrap; }
+  a.fs-boks span.nyaha, a.fs-boks strong span.nyaha { display:inline-block; margin-top:0; }
+  .fs-k.k-d .nyaha, .fs-k.k-e .nyaha { background:#fff; color:#7c3aed !important; }
+  .fs-wbox { border-radius:.6rem; padding:.2rem .45rem .5rem; }
+  .fs-wl { background:#ecfdf5; border:2px solid #10b981; }
+  .fs-wh { background:#fff7ed; border:2px solid #f97316; align-self:start; }
+  .fs-wl > a.fs-boks:first-child { border-left:4px solid #10b981; }
+  .fs-wh > a.fs-boks:first-child { border-left:4px solid #f97316; }
+  .fs-stans { margin-top:.6rem; border:2px dashed #dc2626 !important; }
+  .fs-gronn { background:#dcfce7 !important; }
+  .fs-svak { border-style:dashed !important; opacity:.9; }
+  .fs-stiplet { font-size:1.1rem; }
+  .fs-gren, .fs-to { display:grid; grid-template-columns:1fr 1fr; gap:.4rem; }
+  .fs-kat { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:.45rem; }
+  a.fs-k { display:flex; flex-direction:column; gap:.15rem; border-radius:8px; padding:.55rem .55rem .5rem; text-decoration:none; color:#111827; font-size:.8rem; line-height:1.3; }
+  a.fs-k b { font-size:1.25rem; }
+  a.fs-k em { font-style:normal; font-weight:600; font-size:.78rem; margin-bottom:.2rem; }
+  a.fs-k small { margin-top:auto; padding-top:.3rem; opacity:.8; font-size:.72rem; }
+  .fs-k.k-a { background:var(--ka); } .fs-k.k-b { background:var(--kb); } .fs-k.k-c { background:var(--kc); } .fs-k.k-c3 { background:#f28a4a; }
+  .fs-k.k-d { background:var(--kd); color:#fff; } .fs-k.k-e { background:var(--ke); color:#fff; }
+  .fs-k.k-d .prikk, .fs-k.k-e .prikk { background:#fff; }
+  a.fs-slutt { display:block; background:#fff; border:2px solid var(--grønn); border-radius:10px; padding:.6rem .9rem; text-decoration:none; color:var(--grå); text-align:center; font-size:.86rem; max-width:720px; margin:0 auto 1.5rem; }
+  a.fs-slutt strong { display:block; color:var(--grønn); font-size:.95rem; }
+  @media (max-width:820px) { .fs-spor { grid-template-columns:1fr; } .fs-kat { grid-template-columns:repeat(2,minmax(0,1fr)); } }
   @media (max-width:600px) { header h1 { font-size:1.45rem; } .faner button { font-size:.78rem; padding:.3rem .6rem; } }
   @media print { .faner { display:none; } .fane[hidden] { display:block !important; } }
 </style>
@@ -126,13 +182,165 @@
 
   <div class="obs"><strong>Slik leser du siden.</strong> Teksten følger gjeldende prosedyrer på St. Olavs hospital: EQS ID 13970 (lungeemboli), 50719 (kateterbasert aspirasjon) og 37226 (DVT). Der de nye amerikanske retningslinjene (AHA/ACC 2026) anbefaler noe annet eller nytt, er det merket <span class="kilde-tag forslag">Nytt i AHA 2026</span>. Disse punktene er ikke innført i EQS ennå. Der Metodebok i indremedisin (OUS) avviker fra vår EQS, står det i en grønn boks merket <span class="kilde-tag mb">Ulikt i Metodebok</span>. Siden er et oppslagsverk og erstatter ikke EQS.</div>
 
-  <div class="to-kol" style="margin:1rem 0">
-    <a class="kort" href="aha2026/" style="text-decoration:none;color:inherit;border-left:5px solid #7c3aed"><h3 style="margin:0 0 .2rem">AHA/ACC 2026 oppsummert →</h3><p>De nye amerikanske retningslinjene: kategori A–E, diagnostikk, behandling og oppfølging.</p></a>
-    <a class="kort" href="metodebok/" style="text-decoration:none;color:inherit;border-left:5px solid #14b8a6"><h3 style="margin:0 0 .2rem">EQS mot Metodebok →</h3><p>Hvor vår prosedyre og Metodebok (OUS) er like, og hvor de skiller seg.</p></a>
+  <div class="kildebar">
+    <span class="kb-tit">Kilder:</span>
+    <span class="kb">EQS 13970 · 50719 · 37226 (St. Olav, intern)</span>
+    <a class="kb" href="https://doi.org/10.1161/CIR.0000000000001415" target="_blank" rel="noopener">AHA/ACC 2026</a>
+    <a class="kb" href="https://doi.org/10.1093/eurheartj/ehz405" target="_blank" rel="noopener">ESC 2019</a>
+    <a class="kb" href="https://metodebok.no/emne/nCgfDyy2/lungeemboli/indremedisin-(ous)" target="_blank" rel="noopener">Metodebok (OUS)</a>
+    <span class="kb-sep"></span>
+    <a class="kb kb-intern" href="aha2026/">AHA/ACC 2026 oppsummert →</a>
+    <a class="kb kb-intern" href="metodebok/">EQS mot Metodebok →</a>
   </div>
 
+  <section id="flytskjema" aria-label="Flytskjema">
+    <h2 class="seksjonstit">Flytskjema: mistanke om lungeemboli</h2>
+    <p class="fotnote" style="margin-top:-.5rem">Bygget etter AHA/ACC 2026-kategoriene A–E. Behandlingen følger EQS på St. Olavs hospital, og AHA-endringer er merket med <span class="nyaha">Nytt AHA</span>. Klikk på en boks for detaljer.</p>
+
+    <div class="fs-start">Mistanke om LE <span>dyspné, brystsmerter, synkope, takykardi, hypoksi</span></div>
+    <div class="fs-pil">↓</div>
+
+    <div class="fs-spor">
+      <!-- USTABIL -->
+      <div class="fs-kol fs-rod">
+        <div class="fs-hode">Ustabil pasient</div>
+        <a class="fs-boks" href="#avansert" data-gaa="avansert">
+          <strong>Hjertestans, obstruktivt sjokk eller BT &lt;90 mmHg</strong>
+          <span>(eller vasopressorbehov)</span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#avansert" data-gaa="avansert">
+          <strong>UFH-bolus · ekko ved sengen</strong>
+          <span>CT når det er trygt. RV-belastning på ekko er nok til å starte behandling</span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#avansert" data-gaa="avansert">
+          <strong>Kardiologisk mottaksvakt · HMI · [PERT <span class="nyaha">Nytt AHA</span>]</strong>
+          <span>[PERT er ikke etablert på St. Olav. Tverrfaglig vurdering: kardiolog, lungelege, akuttmedisiner, intervensjonsradiolog.] Behandles som kategori E (se under)</span>
+        </a>
+        <a class="fs-boks fs-stans" href="#avansert" data-gaa="avansert">
+          <strong>Hjertestans</strong>
+          <span>AHLR. Alteplase 0,6 mg/kg (maks 50 mg). ECMO-vurdering etter 15 min. AHLR 60–90 min etter trombolyse</span>
+        </a>
+      </div>
+
+      <!-- STABIL -->
+      <div class="fs-kol fs-bla">
+        <div class="fs-hode">Stabil pasient</div>
+        <div class="fs-boks fs-skjema">
+          <strong>Klinisk sannsynlighet (Wells)</strong>
+          <label><input type="checkbox" class="fw" data-p="3" id="fw1"> Kliniske tegn på DVT <i>3</i></label>
+          <label><input type="checkbox" class="fw" data-p="3" id="fw2"> LE er mest sannsynlige diagnose <i>3</i></label>
+          <label><input type="checkbox" class="fw" data-p="1.5" id="fw3"> Puls &gt;100 <i>1,5</i></label>
+          <label><input type="checkbox" class="fw" data-p="1.5" id="fw4"> Immobilisering ≥3 d eller kirurgi siste 4 uker <i>1,5</i></label>
+          <label><input type="checkbox" class="fw" data-p="1.5" id="fw5"> Tidligere DVT eller LE <i>1,5</i></label>
+          <label><input type="checkbox" class="fw" data-p="1" id="fw6"> Hemoptyse <i>1</i></label>
+          <label><input type="checkbox" class="fw" data-p="1" id="fw7"> Aktiv kreft <i>1</i></label>
+          <div class="fs-res" id="fw-res" aria-live="polite">Wells 0: LE lite sannsynlig → D-dimer</div>
+        </div>
+        <div class="fs-gren">
+          <div>
+            <div class="fs-pil">↓</div>
+            <div class="fs-wbox fs-wl">
+            <a class="fs-boks" href="#diagnostikk" data-gaa="diagnostikk"><strong>Lite sannsynlig (Wells ≤4)</strong><span>D-dimer, aldersjustert</span></a>
+            <div class="fs-boks fs-skjema">
+              <strong>Aldersjustert D-dimer</strong>
+              <label class="fs-inp">Alder <input type="number" id="fd-alder" min="18" max="110" inputmode="numeric"></label>
+              <label class="fs-inp">D-dimer mg/L FEU <input type="number" id="fd-verdi" min="0" step="0.01" inputmode="decimal"></label>
+              <div class="fs-res" id="fd-res" aria-live="polite">Grense: 0,50 under 50 år · alder × 0,01 · 0,80 over 80 år</div>
+            </div>
+            <div class="fs-pil">↓</div>
+            <div class="fs-to">
+              <a class="fs-boks fs-gronn" href="#diagnostikk" data-gaa="diagnostikk"><strong>Negativ</strong><span>LE utelukket</span></a>
+              <a class="fs-boks" href="#diagnostikk" data-gaa="diagnostikk"><strong>Positiv</strong><span>→ CT</span></a>
+            </div>
+            </div>
+          </div>
+          <div>
+            <div class="fs-pil">↓</div>
+            <div class="fs-wbox fs-wh">
+            <a class="fs-boks" href="#diagnostikk" data-gaa="diagnostikk"><strong>Sannsynlig (Wells &gt;4)</strong><span>Rett til CT. Start LMWH ved akseptabel blødningsrisiko</span></a>
+            <div class="fs-pil fs-stiplet">⇢</div>
+            <a class="fs-boks fs-svak" href="#diagnostikk" data-gaa="diagnostikk"><strong>CUS</strong><span>ved symptomer på DVT</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#diagnostikk" data-gaa="diagnostikk">
+          <strong>CT lungearterier</strong>
+          <span>V/Q SPECT hvis CT ikke kan gjøres. RV/LV-ratio som tall i svaret <span class="nyaha">Nytt AHA</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#kategori" data-gaa="kategori">
+          <strong>LE påvist: klassifiser etter AHA-klasser A–E</strong>
+          <span>sPESI · RV (ekko/CT) · troponin/proBNP · laktat <span class="nyaha">Nytt AHA</span></span>
+        </a>
+      </div>
+
+      <!-- GRAVID -->
+      <div class="fs-kol fs-rosa">
+        <div class="fs-hode">Gravid</div>
+        <a class="fs-boks" href="#diagnostikk" data-gaa="diagnostikk">
+          <strong>Skårer er ikke validert</strong>
+          <span>D-dimer stiger i svangerskapet. Normal verdi har likevel høy negativ prediktiv verdi</span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#diagnostikk" data-gaa="diagnostikk">
+          <strong>DVT-symptomer → CUS</strong>
+          <span>Ellers CT (lavdose) eller V/Q SPECT. Graviditetstilpasset YEARS kan brukes <span class="nyaha">Nytt AHA</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#spesielle" data-gaa="spesielle">
+          <strong>LMWH</strong>
+          <span>Hele svangerskapet og 6 uker etter fødsel, minst 3–6 mnd. Ikke DOAK eller warfarin</span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#spesielle" data-gaa="spesielle">
+          <strong>Ustabil gravid</strong>
+          <span>Tverrfaglig med obstetriker. Trombolyse relativt kontraindisert, men aktuelt ved livstruende tilstand. Kateter eller ECMO. Over 20 uker: forbered keisersnitt ved stans</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="fs-pil">↓</div>
+    <h3 style="text-align:center;margin:.2rem 0 .6rem">AHA/ACC-kategori og behandling</h3>
+    <div class="fs-kat">
+      <a class="fs-k k-a" href="#behandling" data-gaa="behandling">
+        <b>A</b><em>Tilfeldig funn, asymptomatisk</em>
+        <span>DOAK <span class="nyaha">Nytt AHA</span></span><span>Poliklinisk</span><small>ESC: lav</small>
+      </a>
+      <a class="fs-k k-b" href="#behandling" data-gaa="behandling">
+        <b>B</b><em>Symptomatisk, sPESI 0</em>
+        <span>DOAK direkte <span class="nyaha">Nytt AHA</span></span><span>Poliklinisk eller tidlig utskrivning</span><small>ESC: lav</small>
+      </a>
+      <a class="fs-k k-c" href="#behandling" data-gaa="behandling">
+        <b>C1–C2</b><em>sPESI ≥1, høyst ett av RV/biomarkør</em>
+        <span>LMWH → DOAK</span><span>Lungemedisinsk sengepost</span><small>ESC: intermediær-lav</small>
+      </a>
+      <a class="fs-k k-c3" href="#avansert" data-gaa="avansert">
+        <b>C3</b><em>Unormal RV og forhøyet biomarkør</em>
+        <span>LMWH <span class="nyaha">Nytt AHA</span> · overvåkning</span><span>[PERT <span class="nyaha">Nytt AHA</span>]. Rescue-reperfusjon ved forverring</span><small>ESC: intermediær-høy</small>
+      </a>
+      <a class="fs-k k-d" href="#avansert" data-gaa="avansert">
+        <b>D1–D2</b><em>Forbigående hypotensjon · normotensivt sjokk <span class="nyaha">Nytt AHA</span></em>
+        <span>HMI · [PERT <span class="nyaha">Nytt AHA</span>]</span><span>Reperfusjon kan vurderes (2b)</span><small>ESC: intermediær-høy</small>
+      </a>
+      <a class="fs-k k-e" href="#avansert" data-gaa="avansert">
+        <b>E1–E2</b><em>Kardiogent sjokk · refraktært sjokk eller stans</em>
+        <span>Trombolyse eller kateter (EQS 50719)</span><span>VA-ECMO ved E2. Ikke flytt før stabil</span><small>ESC: høy</small>
+      </a>
+    </div>
+    <p class="fotnote" style="text-align:center">Systemisk trombolyse gjør skade i A–C2 (AHA klasse 3). R-modifikator ved hypoksi: se <a href="#kategori" data-gaa="kategori">kalkulatoren</a>.</p>
+
+    <div class="fs-pil">↓</div>
+    <a class="fs-slutt" href="#oppfolging" data-gaa="oppfolging">
+      <strong>Utskrivning og oppfølging</strong>
+      <span>Epikrise med årsak og varighet · kontakt innen 1 uke <span class="nyaha">Nytt AHA</span> · kontroll innen 3 mnd · spør om CTEPD-symptomer i 1 år <span class="nyaha">Nytt AHA</span></span>
+    </a>
+  </section>
+
   <nav class="faner" role="tablist" aria-label="Kapitler">
-    <button role="tab" data-fane="oversikt" aria-selected="true">Hurtigoversikt</button>
+    <button role="tab" data-fane="oversikt" aria-selected="true">Tabelloversikt</button>
     <button role="tab" data-fane="diagnostikk">Diagnostikk</button>
     <button role="tab" data-fane="kategori">Kategori A–E</button>
     <button role="tab" data-fane="behandling">Antikoagulasjon</button>
@@ -575,6 +783,7 @@
 
     <h3>Endringslogg</h3>
     <table class="liten">
+      <tr><td>21.12.2026</td><td>Ny forside med flytskjema etter AHA-kategoriene, Wells-skjema og D-dimer-kalkulator. Kildelinje øverst.</td></tr>
       <tr><td>21.12.2026</td><td>Rettet etter utvidet EQS 13970: DOAK er førstevalg, aldersjustert D-dimer er nevnt, YEARS bevisst ikke innført.</td></tr>
       <tr><td>21.12.2026</td><td>Nye undersider: AHA/ACC 2026 oppsummert og EQS mot Metodebok.</td></tr>
       <tr><td>21.12.2026</td><td>D-dimer-avsnittet gjennomgått: bruk, feilkilder, graviditet, prøvetaking. Kalkulatoren viser aldersjustert strategi og YEARS hver for seg.</td></tr>
@@ -635,11 +844,11 @@
     B1:['DOAK direkte (1)','Poliklinisk behandling eller tidlig utskrivning hvis Hestia/sPESI er negativ og oppfølging er sikret (2a)','Subsegmental: avklar DVT med UL hvis det endrer behandlingen'],
     B2:['DOAK direkte (1)','Poliklinisk behandling eller tidlig utskrivning hvis Hestia/sPESI er negativ og oppfølging er sikret (2a)'],
     C1:['LMWH framfor UFH (1), deretter DOAK','Innleggelse på sengepost','Mål troponin eller proBNP (1) og laktat (1). RV-vurdering (1)','Systemisk trombolyse: 3 skade. CDL/MT: 3 ingen nytte'],
-    C2:['LMWH framfor UFH (1), deretter DOAK','Innleggelse. Mål laktat (1)','PERT-vurdering (1)','Systemisk trombolyse: 3 skade'],
-    C3:['LMWH (1). Overvåkning','PERT-vurdering (1). MAP <80 kan tilsi opptrapping (2a)','Reperfusjon: usikker nytte (2b). Vurder ved forverring','Unngå intubasjon og dyp sedasjon (3 skade)'],
-    D1:['LMWH, eller UFH hvis prosedyre er nær','HMI eller intensiv. PERT (1)','Systemisk trombolyse, CDL, MT eller kirurgi kan vurderes (2b)','Væske kan vurderes ved lav preload (2b)'],
-    D2:['LMWH, eller UFH hvis prosedyre er nær','HMI eller intensiv. PERT (1)','Vasopressor eller inotropi (1)','Systemisk trombolyse, CDL, MT eller kirurgi kan vurderes (2b)','St. Olav: kateteraspirasjon er i dag ikke indisert uten sBT <90 (EQS 50719)'],
-    E1:['UFH eller LMWH. Vasopressor eller inotropi (1)','HMI eller intensiv. PERT (1). Ikke flytt pasienten før stabilisering','Systemisk trombolyse, CDL, MT eller kirurgi (2a)','Ved kontraindikasjon eller mislykket trombolyse: kateteraspirasjon (EQS 50719)'],
+    C2:['LMWH framfor UFH (1), deretter DOAK','Innleggelse. Mål laktat (1)','[PERT-vurdering (1)]. Ikke etablert på St. Olav: tverrfaglig vurdering','Systemisk trombolyse: 3 skade'],
+    C3:['LMWH (1). Overvåkning','[PERT-vurdering (1)]: tverrfaglig vurdering. MAP <80 kan tilsi opptrapping (2a)','Reperfusjon: usikker nytte (2b). Vurder ved forverring','Unngå intubasjon og dyp sedasjon (3 skade)'],
+    D1:['LMWH, eller UFH hvis prosedyre er nær','HMI eller intensiv. [PERT (1)]: tverrfaglig vurdering','Systemisk trombolyse, CDL, MT eller kirurgi kan vurderes (2b)','Væske kan vurderes ved lav preload (2b)'],
+    D2:['LMWH, eller UFH hvis prosedyre er nær','HMI eller intensiv. [PERT (1)]: tverrfaglig vurdering','Vasopressor eller inotropi (1)','Systemisk trombolyse, CDL, MT eller kirurgi kan vurderes (2b)','St. Olav: kateteraspirasjon er i dag ikke indisert uten sBT <90 (EQS 50719)'],
+    E1:['UFH eller LMWH. Vasopressor eller inotropi (1)','HMI eller intensiv. [PERT (1)]: tverrfaglig vurdering. Ikke flytt pasienten før stabilisering','Systemisk trombolyse, CDL, MT eller kirurgi (2a)','Ved kontraindikasjon eller mislykket trombolyse: kateteraspirasjon (EQS 50719)'],
     E2:['UFH eller LMWH. Vasopressor eller inotropi (1)','Systemisk trombolyse (2a). VA-ECMO (2a)','Hjertestans: alteplase 0,6 mg/kg (maks 50 mg), vurder ECMO etter 15 min','Kirurgi uten mekanisk sirkulasjonsstøtte: 3 ingen nytte']
   };
   const esc = {A1:'Lav',B1:'Lav',B2:'Lav',C1:'Intermediær-lav',C2:'Intermediær-lav',C3:'Intermediær-høy',D1:'Intermediær-høy (forbigående hypotensjon)',D2:'Intermediær-høy / normotensivt sjokk',E1:'Høy',E2:'Høy (hjertestans eller refraktært sjokk)'};
@@ -678,6 +887,23 @@
   }
   kalk.addEventListener('change', kat);
   kat();
+
+  // Flytskjema: Wells og D-dimer
+  { const fr = document.getElementById('fw-res');
+    const fw = () => { let p=0; document.querySelectorAll('.fw:checked').forEach(c=>p+=parseFloat(c.dataset.p));
+      const t = String(p).replace('.',',');
+      if(p>4){ fr.textContent='Wells '+t+': LE sannsynlig → CT lungearterier'; fr.className='fs-res pos'; }
+      else { fr.textContent='Wells '+t+': LE lite sannsynlig → D-dimer'; fr.className='fs-res'; } };
+    document.querySelectorAll('.fw').forEach(c=>c.addEventListener('change',fw));
+    const fa=document.getElementById('fd-alder'), fv=document.getElementById('fd-verdi'), fd=document.getElementById('fd-res');
+    const f2 = x => x.toFixed(2).replace('.',',');
+    const fdd = () => { const a=parseFloat(fa.value), v=parseFloat(String(fv.value).replace(',','.'));
+      if(isNaN(a)){ fd.textContent='Grense: 0,50 under 50 år · alder × 0,01 · 0,80 over 80 år'; fd.className='fs-res'; return; }
+      const g = a<50 ? 0.5 : (a>80 ? 0.8 : a*0.01);
+      if(isNaN(v)){ fd.textContent='Grense for '+a+' år: '+f2(g)+' mg/L FEU'; fd.className='fs-res'; return; }
+      if(v<g){ fd.textContent=f2(v)+' < '+f2(g)+': negativ. LE utelukket'; fd.className='fs-res neg'; }
+      else { fd.textContent=f2(v)+' ≥ '+f2(g)+': positiv → CT'; fd.className='fs-res pos'; } };
+    [fa,fv].forEach(e=>e.addEventListener('input',fdd)); }
 })();
 </script>
 </body>
