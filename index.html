@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Akutt lungeemboli — Lungemedisinsk avdeling, St. Olavs hospital</title>
+<meta name="claude:search" content="Klinisk oppslagsside om akutt lungeemboli for leger, med faner for diagnostikk, risikokategori, antikoagulasjon, avansert behandling og oppfølging. Inneholder kalkulator for D-dimer-grense og for AHA/ACC-kategori A–E. Blå og hvit layout med fargekodede kategorier.">
+<style>
+  :root { --blå:#1a3a5c; --mellomblå:#2563a8; --lyseblå:#dbeafe; --grønn:#166534; --lysgrønn:#dcfce7; --grønnbg:#dcfce7;
+    --rød:#991b1b; --lysrød:#fee2e2; --gul:#92400e; --lysgul:#fef3c7; --grå:#374151; --kant:#e5e7eb;
+    --ka:#e8f08a; --kb:#f8d34f; --kc:#f6a35b; --kd:#ef6f5e; --ke:#e2416f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; color:var(--grå); background:#f8fafc; line-height:1.6; }
+  header { background:var(--blå); color:#fff; padding:2.2rem 1.5rem 1.8rem; text-align:center; }
+  header h1 { font-size:2rem; font-weight:700; margin-bottom:.4rem; }
+  header .sub { font-size:1rem; opacity:.88; max-width:680px; margin:0 auto; }
+  .badges { margin-top:1rem; display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; }
+  .badge { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:999px; font-size:.78rem; padding:.2rem .75rem; }
+  .ki-varsel { color:#b42318; background:#fef3f2; border-left:4px solid #d92d20; border-radius:4px; padding:6px 10px; margin:6px auto 10px; font-size:14px; font-weight:600; max-width:680px; text-align:left; }
+  .container { max-width:980px; margin:0 auto; padding:1.5rem 1rem 4rem; }
+  h2.seksjonstit { font-size:1.25rem; color:var(--blå); font-weight:700; border-bottom:2px solid var(--mellomblå); padding-bottom:.4rem; margin:1rem 0 1rem; }
+  h3 { color:var(--blå); font-size:1.02rem; margin:1.3rem 0 .5rem; }
+  p, li { font-size:.93rem; }
+  ul, ol { padding-left:1.3rem; margin:.4rem 0 .8rem; }
+  li { margin:.3rem 0; }
+  a { color:var(--mellomblå); }
+  .info { background:var(--lyseblå); border-left:4px solid var(--mellomblå); border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .obs { background:var(--lysgul); border-left:4px solid #d97706; border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .fotnote { font-size:.8rem; color:#64748b; margin:.3rem 0 .8rem; }
+  .kilde-tag { display:inline-block; background:#eef2f7; color:#475569; border-radius:4px; font-size:.7rem; font-weight:600; padding:0 .4rem; margin-left:.15rem; white-space:nowrap; vertical-align:1px; }
+  .kilde-tag.forslag { background:#ede9fe; color:#5b21b6; }
+  /* faner */
+  .faner { display:flex; flex-wrap:wrap; gap:.35rem; margin:1.2rem 0 .5rem; position:sticky; top:0; background:#f8fafc; padding:.5rem 0; z-index:5; border-bottom:1px solid var(--kant); }
+  .faner button { font:inherit; font-size:.85rem; border:1px solid var(--kant); background:#fff; color:var(--blå); border-radius:999px; padding:.35rem .85rem; cursor:pointer; }
+  .faner button[aria-selected="true"] { background:var(--mellomblå); border-color:var(--mellomblå); color:#fff; font-weight:600; }
+  /* tabeller */
+  .tabell-wrap { overflow-x:auto; margin:.5rem 0; }
+  table { border-collapse:collapse; width:100%; background:#fff; font-size:.86rem; }
+  th, td { border:1px solid var(--kant); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+  th { background:var(--blå); color:#fff; font-weight:600; }
+  table.liten { font-size:.84rem; }
+  table.liten td:last-child { text-align:right; width:3rem; }
+  .kat-tabell tr.k-a td:first-child { border-left:6px solid var(--ka); }
+  .kat-tabell tr.k-b td:first-child { border-left:6px solid var(--kb); }
+  .kat-tabell tr.k-c td:first-child { border-left:6px solid var(--kc); }
+  .kat-tabell tr.k-d td:first-child { border-left:6px solid var(--kd); }
+  .kat-tabell tr.k-e td:first-child { border-left:6px solid var(--ke); }
+  .matrise td { text-align:center; font-size:.8rem; }
+  .matrise td:first-child { text-align:left; font-weight:600; }
+  .m-2a { background:#fde68a; } .m-2b { background:#fed7aa; } .m-ingen { background:#fecdd3; } .m-skade { background:#b91c1c; color:#fff; }
+  /* flyt */
+  ol.flyt { list-style:none; padding:0; counter-reset:f; }
+  ol.flyt li { counter-increment:f; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.65rem .9rem .65rem 2.8rem; position:relative; margin:.45rem 0; }
+  ol.flyt li::before { content:counter(f); position:absolute; left:.8rem; top:.6rem; background:var(--mellomblå); color:#fff; width:1.5rem; height:1.5rem; border-radius:50%; text-align:center; font-weight:700; font-size:.85rem; line-height:1.5rem; }
+  ol.flyt li:first-child::before { background:#b91c1c; }
+  /* kort */
+  .to-kol { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; }
+  .kort { background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.8rem 1rem; }
+  .kort h3 { margin-top:0; }
+  ul.tett li { margin:.1rem 0; font-size:.86rem; }
+  .kat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:.6rem; margin:.8rem 0; }
+  .kat { border-radius:8px; padding:.7rem .8rem; color:#1f2937; }
+  .kat h3 { margin:0 0 .3rem; font-size:.92rem; color:#111827; }
+  .kat p { font-size:.82rem; }
+  .k-a.kat { background:var(--ka); } .k-b.kat { background:var(--kb); } .k-c.kat { background:var(--kc); } .k-d.kat { background:var(--kd); color:#fff; } .k-e.kat { background:var(--ke); color:#fff; }
+  .k-d.kat h3, .k-e.kat h3 { color:#fff; }
+  /* kalkulator */
+  .kalk { background:#fff; border:2px solid var(--mellomblå); border-radius:10px; padding:1rem 1.1rem; margin:1rem 0; }
+  .kalk h3 { margin-top:0; }
+  .kalk fieldset { border:1px solid var(--kant); border-radius:6px; padding:.5rem .8rem .6rem; margin:.6rem 0; }
+  .kalk legend { font-weight:700; color:var(--blå); font-size:.88rem; padding:0 .3rem; }
+  .kalk label { display:block; font-size:.88rem; margin:.25rem 0; cursor:pointer; }
+  .kalk input[type=number] { font:inherit; width:7rem; padding:.25rem .4rem; border:1px solid #cbd5e1; border-radius:4px; margin-left:.3rem; }
+  .kalk-rad { display:flex; flex-wrap:wrap; gap:1rem; }
+  .kalk-rad label { display:inline-block; }
+  .resultat { background:var(--lyseblå); border-radius:6px; padding:.7rem .9rem; margin-top:.6rem; font-size:.92rem; }
+  .resultat.stor { font-size:.95rem; }
+  .resultat .katnavn { font-size:1.3rem; font-weight:800; display:inline-block; padding:.05rem .6rem; border-radius:6px; margin-right:.4rem; }
+  .resultat ul { margin:.4rem 0 0; }
+  /* tidslinje */
+  .tidslinje { border-left:3px solid var(--mellomblå); margin:.6rem 0 1rem .4rem; padding-left:1rem; }
+  .tl { position:relative; margin:.6rem 0; font-size:.9rem; display:flex; gap:.8rem; flex-wrap:wrap; }
+  .tl::before { content:""; position:absolute; left:-1.45rem; top:.4rem; width:.75rem; height:.75rem; border-radius:50%; background:var(--mellomblå); }
+  .tl-tid { font-weight:700; color:var(--blå); min-width:6.5rem; }
+  .tl span:last-child { flex:1; min-width:220px; }
+  .ressurs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:.7rem; }
+  .ressurs { background:#fff; border:1px solid var(--kant); border-radius:7px; padding:.7rem .9rem; font-size:.86rem; }
+  .ressurs a { font-weight:600; text-decoration:none; }
+  .ressurs .kilde { display:block; font-size:.78rem; color:#64748b; margin-top:.2rem; }
+  footer { background:var(--blå); color:rgba(255,255,255,.78); text-align:center; padding:1.4rem; font-size:.82rem; }
+  footer a { color:#fff; }
+  @media (max-width:600px) { header h1 { font-size:1.45rem; } .faner button { font-size:.78rem; padding:.3rem .6rem; } }
+  @media print { .faner { display:none; } .fane[hidden] { display:block !important; } }
+</style>
+</head>
+<body>
+<nav class="gn" aria-label="Fagressurser"><style>
+.gn{background:#0f2535;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;line-height:1}
+.gn ul{list-style:none;margin:0 auto;padding:0 12px;max-width:1180px;display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
+.gn li{margin:0;display:flex;align-items:stretch}
+.gn a{display:flex;align-items:center;padding:9px 13px;color:#9bb8cc;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.gn a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.gn a[aria-current="page"]{color:#fff;font-weight:700;border-bottom-color:#7fb6dd;background:rgba(255,255,255,.04)}
+.gn a[aria-current="section"]{color:#dce9f2;font-weight:600;border-bottom-color:#4a90c4}
+.gn .sep{display:flex;align-items:center;padding:0 2px;color:#2a4a60;font-size:18px;user-select:none}
+.gn .sub{font-size:13px;padding:9px 11px}
+.gn a[aria-current="page"].sub{color:#fff;background:#1a3a5c;border-bottom-color:#7fb6dd;border-radius:4px 4px 0 0}
+@media print{.gn{display:none}}
+</style><ul><li><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a></li><li><a href="https://holeira.github.io/Lungekreft/">Lungekreft</a></li><li><a href="https://holeira.github.io/Lungeinfeksjoner/">Lungeinfeksjoner</a></li><li><a href="https://holeira.github.io/ILD/">ILD</a></li><li><a href="https://holeira.github.io/Lungeemboli/" aria-current="page">Lungeemboli</a></li></ul></nav>
+
+<header>
+  <h1>Akutt lungeemboli</h1>
+  <p class="ki-varsel" role="note">⚠ Laget med hjelp av KI. Vurder kvaliteten og påliteligheten til innholdet før du bruker det. Kontroller ved å sjekke kildene.</p>
+  <p class="sub">Retningslinje for utredning, behandling og oppfølging av akutt lungeemboli. Bygger på St. Olavs EQS og viser hva som er endret i de nye amerikanske retningslinjene (AHA/ACC 2026).</p>
+  <div class="badges">
+    <span class="badge">Lungemedisinsk avdeling, St. Olavs hospital</span>
+    <span class="badge">AHA/ACC 2026 · ESC 2019</span>
+    <span class="badge">Basert på EQS 13970</span><span class="badge">Oppdatert des 2026</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="obs"><strong>Slik leser du siden.</strong> Teksten følger gjeldende prosedyrer på St. Olavs hospital: EQS ID 13970 (lungeemboli), 50719 (kateterbasert aspirasjon) og 37226 (DVT). Der de nye amerikanske retningslinjene (AHA/ACC 2026) anbefaler noe annet eller nytt, er det merket <span class="kilde-tag forslag">Nytt i AHA 2026</span>. Disse punktene er ikke innført i EQS ennå. Siden er et oppslagsverk og erstatter ikke EQS.</div>
+
+  <nav class="faner" role="tablist" aria-label="Kapitler">
+    <button role="tab" data-fane="oversikt" aria-selected="true">Hurtigoversikt</button>
+    <button role="tab" data-fane="diagnostikk">Diagnostikk</button>
+    <button role="tab" data-fane="kategori">Kategori A–E</button>
+    <button role="tab" data-fane="behandling">Antikoagulasjon</button>
+    <button role="tab" data-fane="avansert">Avansert behandling og PERT</button>
+    <button role="tab" data-fane="spesielle">Spesielle grupper</button>
+    <button role="tab" data-fane="oppfolging">Varighet og oppfølging</button>
+    <button role="tab" data-fane="kilder">Kilder og avvik</button>
+  </nav>
+
+  <!-- ================= OVERSIKT ================= -->
+  <section class="fane" id="oversikt">
+    <h2 class="seksjonstit">Fra mistanke til tiltak</h2>
+    <ol class="flyt">
+      <li><strong>Hemodynamisk ustabil?</strong> Systolisk BT under 90 mmHg, vasopressorbehov eller hjertestans: start UFH-bolus, ekko ved sengen, tilkall erfaren overlege og PERT. Ikke vent på CT hvis ekko viser RV-belastning og CT ikke er trygt. <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>Stabil: vurder pretestsannsynlighet</strong> med Wells eller Geneva. <a href="#diagnostikk" data-gaa="diagnostikk">Diagnostikk →</a></li>
+      <li><strong>Lav eller middels sannsynlighet:</strong> D-dimer. Under grensen betyr ingen bildediagnostikk. Aldersjustert grense (alder × 10 µg/L) <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
+      <li><strong>Høy sannsynlighet eller positiv D-dimer:</strong> CT lungearterier. Start LMWH under utredning ved moderat eller høy mistanke og akseptabel blødningsrisiko.</li>
+      <li><strong>Påvist LE: klassifiser</strong> etter AHA/ACC-kategori A–E med sPESI, RV på ekko eller CT, troponin eller proBNP og laktat. <a href="#kategori" data-gaa="kategori">Kalkulator →</a></li>
+      <li><strong>Behandle etter kategori</strong> (tabellen under), og planlegg varighet og oppfølging før utskrivning.</li>
+    </ol>
+
+    <div class="tabell-wrap">
+    <table class="kat-tabell">
+      <thead><tr><th>Kategori</th><th>ESC 2019 (omtrent)</th><th>Antikoagulasjon</th><th>Nivå og logistikk</th><th>Reperfusjon</th></tr></thead>
+      <tbody>
+        <tr class="k-a"><td><strong>A</strong> Tilfeldig funn, asymptomatisk</td><td>Lav</td><td>DOAK</td><td>Poliklinisk</td><td>Nei (skade)</td></tr>
+        <tr class="k-b"><td><strong>B</strong> Symptomatisk, sPESI 0</td><td>Lav</td><td>DOAK</td><td>Poliklinisk eller tidlig utskrivning (Hestia/sPESI)</td><td>Nei (skade)</td></tr>
+        <tr class="k-c"><td><strong>C1–C2</strong> sPESI ≥1, høyst ett av RV/biomarkør</td><td>Intermediær-lav</td><td>LMWH, deretter DOAK</td><td>Sengepost</td><td>Nei (systemisk trombolyse: skade)</td></tr>
+        <tr class="k-c"><td><strong>C3</strong> Unormal RV og forhøyet biomarkør</td><td>Intermediær-høy</td><td>LMWH</td><td>Overvåkning, PERT</td><td>Usikker nytte (2b). Ved forverring: vurder</td></tr>
+        <tr class="k-d"><td><strong>D1</strong> Forbigående hypotensjon<br><strong>D2</strong> Normotensivt sjokk</td><td>(Intermediær-høy)</td><td>LMWH (UFH hvis prosedyre er nær)</td><td>HMI/intensiv, PERT</td><td>Kan vurderes (2b): trombolyse, kateter eller kirurgi</td></tr>
+        <tr class="k-e"><td><strong>E1</strong> Kardiogent sjokk<br><strong>E2</strong> Refraktært sjokk eller hjertestans</td><td>Høy</td><td>UFH eller LMWH</td><td>HMI/intensiv, PERT. Ikke flytt før stabil</td><td>E1: rimelig (2a). E2: trombolyse, VA-ECMO</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="fotnote">Tallene i parentes er AHA-anbefalingsklasse: 1 anbefalt, 2a rimelig, 2b kan vurderes, 3 ingen nytte eller skade.</p>
+  </section>
+
+  <!-- ================= DIAGNOSTIKK ================= -->
+  <section class="fane" id="diagnostikk" hidden>
+    <h2 class="seksjonstit">Diagnostikk</h2>
+
+    <h3>Klinikk og basisutredning</h3>
+    <p>Symptomene varierer fra ingen til pleurale brystsmerter, dyspné, takykardi, hemoptyse, synkope og sirkulatorisk kollaps. Ta blodprøver inkludert D-dimer, troponin, proBNP og koagulasjonsstatus, arteriell blodgass med laktat, EKG og eventuelt rtg thorax. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></p>
+
+    <div class="to-kol">
+      <div class="kort">
+        <h3>Forenklet Geneva</h3>
+        <table class="liten">
+          <tr><td>Tidligere LE eller DVT</td><td>1</td></tr>
+          <tr><td>Puls 75–94</td><td>1</td></tr>
+          <tr><td>Puls ≥95</td><td>2</td></tr>
+          <tr><td>Kirurgi eller brudd siste måned</td><td>1</td></tr>
+          <tr><td>Hemoptyse</td><td>1</td></tr>
+          <tr><td>Aktiv kreft</td><td>1</td></tr>
+          <tr><td>Ensidig smerte i underekstremitet</td><td>1</td></tr>
+          <tr><td>Smerte ved palpasjon av dype vener og ensidig ødem</td><td>1</td></tr>
+          <tr><td>Alder &gt;65 år</td><td>1</td></tr>
+        </table>
+        <p class="fotnote">0–1 lav, 2–4 middels, ≥5 høy. Puls ≥95 gir 2 poeng i den validerte skåren. <span class="kilde-tag">ESC 2019</span></p>
+      </div>
+      <div class="kort">
+        <h3>Wells (LE)</h3>
+        <table class="liten">
+          <tr><td>Kliniske tegn på DVT</td><td>3</td></tr>
+          <tr><td>LE mest sannsynlige diagnose</td><td>3</td></tr>
+          <tr><td>Puls &gt;100</td><td>1,5</td></tr>
+          <tr><td>Immobilisering ≥3 d eller kirurgi siste 4 uker</td><td>1,5</td></tr>
+          <tr><td>Tidligere LE eller DVT</td><td>1,5</td></tr>
+          <tr><td>Hemoptyse</td><td>1</td></tr>
+          <tr><td>Aktiv kreft</td><td>1</td></tr>
+        </table>
+        <p class="fotnote">To-nivå: ≤4 LE lite sannsynlig, &gt;4 LE sannsynlig. <span class="kilde-tag">EQS</span></p>
+      </div>
+    </div>
+
+    <h3>D-dimer</h3>
+    <ul>
+      <li>Normal D-dimer har høy negativ prediktiv verdi ved lav eller middels pretestsannsynlighet. Ved høy sannsynlighet: CT uansett D-dimer. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></li>
+      <li>Ved infeksjon eller inflammasjon er D-dimer ofte forhøyet. Vurder om LE fortsatt er sannsynlig før CT. <span class="kilde-tag">EQS</span></li>
+      <li><strong>Aldersjustert grense</strong> (alder × 10 µg/L FEU for pasienter over 50 år) utelukker LE ved lav eller middels sannsynlighet (2a). <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>YEARS</strong> (2a): har pasienten ingen av 1) kliniske tegn på DVT, 2) hemoptyse, 3) LE som mest sannsynlige diagnose, er grensen 1000 µg/L. Med ett eller flere kriterier er grensen 500 µg/L. <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
+    </ul>
+
+    <div class="kalk" id="ddimer-kalk">
+      <h3>Kalkulator: D-dimer-grense</h3>
+      <div class="kalk-rad">
+        <label>Alder <input type="number" id="dd-alder" min="18" max="110" placeholder="år"></label>
+        <label>D-dimer (µg/L FEU) <input type="number" id="dd-verdi" min="0" placeholder="µg/L"></label>
+      </div>
+      <fieldset><legend>YEARS-kriterier</legend>
+        <label><input type="checkbox" class="dd-years"> Kliniske tegn på DVT</label>
+        <label><input type="checkbox" class="dd-years"> Hemoptyse</label>
+        <label><input type="checkbox" class="dd-years"> LE er mest sannsynlige diagnose</label>
+      </fieldset>
+      <div class="resultat" id="dd-res" aria-live="polite">Fyll inn alder og D-dimer.</div>
+      <p class="fotnote">Gjelder bare hemodynamisk stabile pasienter med lav eller middels klinisk sannsynlighet. Sjekk at laboratoriet oppgir FEU og hvilken enhet som brukes (µg/L eller mg/L).</p>
+    </div>
+
+    <h3>Bildediagnostikk</h3>
+    <ul>
+      <li><strong>CT lungearterier</strong> er førstevalg (1). Positiv CT eller V/Q med høy sannsynlighet er nok til å stille diagnosen. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></li>
+      <li><strong>V/Q SPECT</strong> når CT ikke kan gjøres (kontrastallergi, nyresvikt, unge kvinner). SPECT foretrekkes over planar V/Q (2a), og V/Q over MR-angiografi (2a). <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></li>
+      <li><strong>UL vener underekstremitet</strong> kan være første undersøkelse ved symptomer på DVT. Etter negativ CT gir den ingen tilleggsverdi (3). <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li>Ekko skal ikke brukes til å bekrefte eller avkrefte LE hos stabile pasienter (3), men er sentralt hos ustabile og til risikovurdering. <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>CT-svaret bør angi RV/LV-ratio som tall</strong> (1) og eventuelle kroniske tegn som webs, retraksjon og bronkialarteriedilatasjon (2b). <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li>Rtg thorax er i EQS anbefalt før CT. AHA omtaler det bare ved graviditet. <span class="kilde-tag">EQS</span></li>
+    </ul>
+
+    <h3>Graviditet</h3>
+    <ul>
+      <li>Skåringssystemene er ikke validert for gravide, og D-dimer stiger normalt i svangerskapet. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></li>
+      <li>Ved DVT-symptomer: start med UL vener underekstremitet. Ellers CT eller V/Q SPECT. <span class="kilde-tag">EQS</span></li>
+      <li>Graviditetstilpasset YEARS kan brukes (2b). Ved normal rtg thorax er lavdose-CT rimelig framfor perfusjonsskintigrafi (2a). <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
+    </ul>
+  </section>
+
+  <!-- ================= KATEGORI ================= -->
+  <section class="fane" id="kategori" hidden>
+    <h2 class="seksjonstit">AHA/ACC-kategori A–E</h2>
+    <p>AHA/ACC 2026 deler akutt LE inn i fem kategorier med undergrupper. Pasienten plasseres etter den mest alvorlige indikatoren og reklassifiseres ved endring. En respiratorisk modifikator (R) legges til ved hypoksi. <span class="kilde-tag">AHA 2026</span></p>
+
+    <div class="kat-grid">
+      <div class="kat k-a"><h3>A · Subklinisk</h3><p>Tilfeldig funn, asymptomatisk (A1)</p></div>
+      <div class="kat k-b"><h3>B · Symptomatisk, lav skår</h3><p>B1 subsegmental<br>B2 segmental eller mer sentral</p></div>
+      <div class="kat k-c"><h3>C · Symptomatisk, forhøyet skår</h3><p>C1 normal RV og biomarkører<br>C2 unormal RV <em>eller</em> forhøyet biomarkør<br>C3 unormal RV <em>og</em> forhøyet biomarkør</p></div>
+      <div class="kat k-d"><h3>D · Incipient kardiopulmonal svikt</h3><p>D1 forbigående hypotensjon<br>D2 normotensivt sjokk</p></div>
+      <div class="kat k-e"><h3>E · Kardiopulmonal svikt</h3><p>E1 vedvarende hypotensjon, kardiogent sjokk<br>E2 refraktært sjokk eller hjertestans</p></div>
+    </div>
+
+    <div class="kalk" id="kat-kalk">
+      <h3>Kalkulator: kategori og tiltak</h3>
+
+      <fieldset><legend>1 · Presentasjon</legend>
+        <label><input type="radio" name="presentasjon" value="tilfeldig"> Tilfeldig funn, asymptomatisk</label>
+        <label><input type="radio" name="presentasjon" value="symptom" checked> Symptomatisk</label>
+      </fieldset>
+
+      <fieldset><legend>2 · sPESI (1 poeng per punkt)</legend>
+        <label><input type="checkbox" class="spesi"> Alder &gt;80 år</label>
+        <label><input type="checkbox" class="spesi"> Kreft</label>
+        <label><input type="checkbox" class="spesi"> Kronisk hjerte- eller lungesykdom</label>
+        <label><input type="checkbox" class="spesi"> Puls ≥110</label>
+        <label><input type="checkbox" class="spesi"> Systolisk BT &lt;100 mmHg</label>
+        <label><input type="checkbox" class="spesi"> SpO₂ &lt;90 %</label>
+      </fieldset>
+
+      <fieldset><legend>3 · Utbredelse, RV og biomarkører</legend>
+        <label><input type="checkbox" id="k-subseg"> Bare subsegmentale embolier</label>
+        <label><input type="checkbox" id="k-rv"> Unormal RV på ekko eller CT (RV/LV &gt;1,0 o.l.)</label>
+        <label><input type="checkbox" id="k-bio"> Forhøyet troponin eller proBNP</label>
+        <label><input type="checkbox" id="k-cit"> Trombe i høyre atrium/ventrikkel (clot-in-transit)</label>
+      </fieldset>
+
+      <fieldset><legend>4 · Hemodynamikk</legend>
+        <label><input type="radio" name="hemo" value="0" checked> Stabil</label>
+        <label><input type="radio" name="hemo" value="d1"> Forbigående hypotensjon (sBT &lt;90 eller fall &gt;40 mmHg i &lt;15 min, eller responderer på væske)</label>
+        <label><input type="radio" name="hemo" value="d2"> Normotensivt sjokk: laktat &gt;2, akutt nyreskade, diurese &lt;0,5 mL/kg/t, endret mental status, MAP &lt;60 eller CI &lt;2,2</label>
+        <label><input type="radio" name="hemo" value="e1"> Vedvarende eller tilbakevendende hypotensjon med kardiogent sjokk</label>
+        <label><input type="radio" name="hemo" value="e2"> Refraktært sjokk eller hjertestans</label>
+      </fieldset>
+
+      <fieldset><legend>5 · Respirasjon</legend>
+        <label><input type="radio" name="resp" value="0" checked> Ingen O₂-behov</label>
+        <label><input type="radio" name="resp" value="1"> SpO₂ &lt;90 %, RF ≥30 eller trenger O₂</label>
+        <label><input type="radio" name="resp" value="2"> &gt;6 L/min på nesekateter eller maske med reservoar</label>
+        <label><input type="radio" name="resp" value="3"> NIV eller respirator</label>
+      </fieldset>
+
+      <div class="resultat stor" id="kat-res" aria-live="polite"></div>
+      <p class="fotnote">Forenklet etter figur 2 i AHA/ACC 2026. sPESI brukes her som alvorlighetsskår. PESI &gt;85, Bova &gt;4 og Hestia ≥1 gir også forhøyet skår. Den respiratoriske modifikatoren R er definert for kategori C–E. Klinisk skjønn går foran.</p>
+    </div>
+
+    <h3>Målinger AHA anbefaler for risikovurdering</h3>
+    <ul>
+      <li>Kategori A–B: Hestia, PESI eller sPESI for å identifisere lav risiko (1).</li>
+      <li>Kategori C: minst én hjertemarkør, troponin eller BNP/proBNP (1).</li>
+      <li><strong>Kategori C–E: laktat, venøst eller arterielt (1).</strong> <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
+      <li>Kategori C–D: RV-vurdering (1). Ekko foretrekkes framfor CT til risikovurdering (2a).</li>
+      <li>Kategori C3: MAP &lt;80 mmHg kan tyde på behov for opptrapping (2a). NEWS2 kan brukes til å fange opp forverring (2b).</li>
+      <li>Kvantifisering av trombebyrde gir ikke tilleggsinformasjon i A–C (3).</li>
+    </ul>
+  </section>
+
+  <!-- ================= BEHANDLING ================= -->
+  <section class="fane" id="behandling" hidden>
+    <h2 class="seksjonstit">Akuttbehandling og antikoagulasjon</h2>
+
+    <div class="info"><strong>Før oppstart:</strong> kartlegg blødningsrisiko (alder &gt;75 år, tidligere blødning, aktiv kreft, tidligere hjerneslag, nyre- eller leversykdom, NSAID og annen antitrombotisk behandling) og kontraindikasjoner mot trombolyse hvis det kan bli aktuelt. <span class="kilde-tag">MB</span> <span class="kilde-tag">EQS</span></div>
+
+    <h3>Under utredning</h3>
+    <ul>
+      <li>Moderat eller høy mistanke: start LMWH i terapeutisk dose mens du venter på CT, hvis blødningsrisikoen er akseptabel. Lav mistanke: vent til diagnosen er stilt. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (2a)</span></li>
+      <li>Ustabil pasient: UFH-bolus 5000–7500 E i.v. (ta APTT før), mens trombolyse eller kateterbehandling vurderes. <span class="kilde-tag">MB</span></li>
+      <li>O₂ ved behov. High-flow (HFNC) er bedre enn vanlig nesekateter ved moderat til alvorlig hypoksi (2a). Vær forsiktig med O₂ ved alvorlig KOLS. <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
+    </ul>
+
+    <h3>Valg av preparat</h3>
+    <div class="tabell-wrap">
+    <table>
+      <thead><tr><th>Situasjon</th><th>Anbefaling</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td>Kategori A–B, ingen kontraindikasjon</td><td>DOAK direkte. Apiksaban er førstevalg i EQS for DVT</td><td><span class="kilde-tag">AHA 2026 (1)</span> <span class="kilde-tag">EQS-DVT</span></td></tr>
+        <tr><td>Kategori C1–E1, parenteral start</td><td><strong>LMWH framfor UFH</strong>, deretter DOAK når pasienten er stabil</td><td><span class="kilde-tag">AHA 2026 (1)</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span></td></tr>
+        <tr><td>Kategori E2, trombolyse nært forestående, alvorlig nyresvikt (CrCl &lt;30) eller høy blødningsrisiko</td><td>UFH-infusjon (kort halveringstid, kan reverseres)</td><td><span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></td></tr>
+        <tr><td>Etter trombolyse eller kateterbehandling</td><td>LMWH framfor UFH når det ikke er blødning og pasienten er stabil</td><td><span class="kilde-tag">AHA 2026 (1)</span> <span class="kilde-tag">MB</span></td></tr>
+        <tr><td>Oral fortsettelse</td><td>DOAK framfor warfarin</td><td><span class="kilde-tag">AHA 2026 (1)</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="fotnote">EQS 13970 bruker i flytskjemaet UFH ved høy og intermediær-høy risiko. AHA 2026 anbefaler LMWH også her, unntatt i E2 og når en prosedyre er nær forestående.</p>
+
+    <h3>Doser</h3>
+    <div class="tabell-wrap">
+    <table>
+      <thead><tr><th>Legemiddel</th><th>Behandlingsdose</th><th>Merknad</th></tr></thead>
+      <tbody>
+        <tr><td>Dalteparin (Fragmin)</td><td>100 E/kg × 2 s.c. (MB: 100–120 E/kg × 2)</td><td>Renal eliminasjon. Anti-Xa ved CrCl &lt;30</td></tr>
+        <tr><td>Enoksaparin (Klexane)</td><td>1 mg/kg × 2 eller 1,5 mg/kg × 1 s.c.</td><td>KMI &gt;40: redusert dose kan vurderes (AHA 2b)</td></tr>
+        <tr><td>Apiksaban (Eliquis)</td><td>10 mg × 2 i 7 dager, deretter 5 mg × 2</td><td>Forlenget fase: 2,5 mg × 2</td></tr>
+        <tr><td>Rivaroksaban (Xarelto)</td><td>15 mg × 2 i 21 dager, deretter 20 mg × 1</td><td>Forlenget fase: 10 mg × 1</td></tr>
+        <tr><td>Edoksaban (Lixiana)</td><td>60 mg × 1 etter minst 5 dager LMWH</td><td>Dosereduksjon ved nyresvikt og lav vekt</td></tr>
+        <tr><td>Dabigatran (Pradaxa)</td><td>150 mg × 2 etter minst 5 dager LMWH</td><td>Obs nyrefunksjon</td></tr>
+        <tr><td>Warfarin (Marevan)</td><td>7,5 mg dag 1 og 2, deretter etter INR (2,0–3,0)</td><td>Overlapp med LMWH i minst 5 dager og INR &gt;2 i 24 timer. Brukes ved APS og Child-Pugh C</td></tr>
+        <tr><td>UFH</td><td>Bolus 80 E/kg (5000–7500 E), deretter infusjon etter APTT</td><td>Se e-håndbok for infusjonsskjema</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="fotnote">Kontroller alltid dosering, nyrefunksjon og interaksjoner (CYP3A4, P-gp) i Felleskatalogen. <span class="kilde-tag">EQS</span> <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">MB</span></p>
+
+    <h3>Støttebehandling ved sirkulatorisk påvirkning</h3>
+    <ul>
+      <li>Væske: høyst 0,5 L krystalloid de første 30 minuttene. For mye volum kan forverre høyre ventrikkelsvikt. AHA: væske kan vurderes ved D1–D2 med lav preload (2b). <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li>Vasopressor eller inotropi ved kardiogent sjokk, D2–E2 (1): noradrenalin først, eventuelt sammen med dobutamin. Vasopressin kan vurderes. <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li>Inhalerte pulmonale vasodilatorer kan vurderes i C2–E (2b). <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>Unngå intubasjon og dyp sedasjon i C–E</strong> med mindre det er klinisk nødvendig (3: skade). Ha vasopressor, inotropi og helst VA-ECMO klart ved intubasjon (1). NIV og overtrykk kan gi hypotensjon. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">MB</span></li>
+      <li>Vena cava-filter bare ved absolutt kontraindikasjon mot antikoagulasjon, og da uthentbart filter (1). Ikke rutinemessig hos antikoagulerte (3: skade). <span class="kilde-tag">AHA 2026</span></li>
+    </ul>
+  </section>
+
+  <!-- ================= AVANSERT ================= -->
+  <section class="fane" id="avansert" hidden>
+    <h2 class="seksjonstit">Avansert behandling og PERT</h2>
+
+    <div class="obs"><strong>PERT (Pulmonary Embolism Response Team)</strong> anbefales for kategori C–E (AHA klasse 1). På St. Olavs hospital er det i dag ingen formell PERT. Indikasjon for kateterbasert aspirasjon skal etter EQS 50719 vurderes tverrfaglig av kardiolog, lungelege, akuttmedisiner og intervensjonsradiolog. <span class="kilde-tag forslag">Nytt i AHA 2026</span>: formell PERT med én varslingsvei for C3, D, E og clot-in-transit.</div>
+
+    <h3>Anbefalingsklasse per kategori (AHA/ACC 2026)</h3>
+    <div class="tabell-wrap">
+    <table class="matrise">
+      <thead><tr><th>Behandling</th><th>A–C1</th><th>C2</th><th>C3</th><th>D1–D2</th><th>E1</th><th>E2</th></tr></thead>
+      <tbody>
+        <tr><td>Systemisk trombolyse</td><td class="m-skade">3 skade</td><td class="m-skade">3 skade</td><td class="m-2b">2b usikker</td><td class="m-2b">2b</td><td class="m-2a">2a</td><td class="m-2a">2a</td></tr>
+        <tr><td>Kateterstyrt trombolyse (CDL)</td><td class="m-ingen">3 ingen nytte</td><td class="m-2b">2b uklar</td><td class="m-2b">2b uklar</td><td class="m-2b">2b</td><td class="m-2a">2a</td><td>–</td></tr>
+        <tr><td>Mekanisk trombektomi / aspirasjon</td><td class="m-ingen">3 ingen nytte</td><td class="m-2b">2b uklar</td><td class="m-2b">2b uklar</td><td class="m-2b">2b</td><td class="m-2a">2a</td><td>–</td></tr>
+        <tr><td>Kirurgisk embolektomi</td><td class="m-ingen">3 ingen nytte</td><td class="m-ingen">3 ingen nytte</td><td class="m-ingen">3 ingen nytte</td><td class="m-2b">2b</td><td class="m-2a">2a</td><td class="m-ingen">3 uten MCS</td></tr>
+        <tr><td>VA-ECMO</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td class="m-2a">2a</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <ul>
+      <li>Clot-in-transit i C3–E2: avansert behandling framfor antikoagulasjon alene (2a).</li>
+      <li>Ved D1–E1 kan kateterbehandling vurderes framfor systemisk trombolyse for å redusere blødningsrisiko (2b). Kirurgi kan vurderes for å redusere risikoen for intrakraniell blødning (2b).</li>
+      <li>Det er ikke vist at CDL er bedre enn MT eller omvendt (2b).</li>
+    </ul>
+
+    <h3>Systemisk trombolyse</h3>
+    <ul>
+      <li><strong>Alteplase (Actilyse) 10 mg bolus over 1–2 min, deretter 90 mg i.v. over 2 timer.</strong> Vekt under 65 kg: høyst 1,5 mg/kg totalt. Best effekt innen 48 timer, men kan gis senere. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></li>
+      <li>Halv dose (10 mg + 40 mg over 2 timer) kan vurderes ved relative kontraindikasjoner eller høy alder. <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (2b)</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
+      <li>Ved trombolyse eller kateterbehandling: overvåkning på intensiv eller HMI (1). <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></li>
+      <li>Etter trombolyse: LMWH (dalteparin 100 E/kg × 2) når det ikke er blødning og pasienten er stabil. Alternativt UFH-infusjon. <span class="kilde-tag">MB</span></li>
+      <li>Blødning: stopp infusjonen. Vurder traneksamsyre, plasma og protamin hvis heparin er gitt. <span class="kilde-tag">MB</span></li>
+    </ul>
+
+    <div class="to-kol">
+      <div class="kort">
+        <h3>Absolutte kontraindikasjoner</h3>
+        <ul class="tett">
+          <li>Tidligere hjerneblødning eller slag av ukjent årsak</li>
+          <li>Iskemisk hjerneslag siste 6 måneder</li>
+          <li>Neoplasme i CNS</li>
+          <li>Større traume, hodeskade eller kirurgi siste 3 uker</li>
+          <li>Aktiv blødning eller økt blødningstendens</li>
+        </ul>
+      </div>
+      <div class="kort">
+        <h3>Relative kontraindikasjoner</h3>
+        <ul class="tett">
+          <li>TIA siste 6 måneder</li>
+          <li>Pågående antikoagulasjon</li>
+          <li>Graviditet eller første uke etter fødsel</li>
+          <li>Ikke-komprimerbare karpunksjoner</li>
+          <li>Traumatisk eller langvarig HLR (&gt;10 min)</li>
+          <li>Ukontrollert hypertensjon (≥180/110)</li>
+          <li>Avansert leversykdom, endokarditt, aktivt ulcus</li>
+          <li>Alder &gt;75 år</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fotnote">Sammenstilt fra EQS 13970 og Metodebok. Listene er litt ulike i de to kildene.</p>
+
+    <h3>Kateterbasert aspirasjon på St. Olavs hospital (EQS 50719)</h3>
+    <ul>
+      <li><strong>Gjeldende indikasjon:</strong> LE med obstruktivt sjokk og systolisk BT under 90 mmHg, <em>og</em> trombolyse er kontraindisert eller har feilet. <span class="kilde-tag">EQS-ASP</span></li>
+      <li>Ved uttalt livstruende sjokk vurderes ECMO først og deretter aspirasjon, eller aspirasjon direkte. <span class="kilde-tag">EQS-ASP</span></li>
+      <li>Utføres av intervensjonsradiolog på angiolab via vena femoralis med 12–24 F kateter, med anestesistøtte og våken pasient. Effekten vurderes med trykkmåling i lungearterien og/eller ekko underveis. <span class="kilde-tag">EQS-ASP</span></li>
+      <li>Etterpå: flatt sengeleie i 2–4 timer og observasjon på overvåkning eller intensiv. <span class="kilde-tag">EQS-ASP</span></li>
+      <li><span class="kilde-tag forslag">Nytt i AHA 2026</span>: Utvid indikasjonen til å omfatte normotensivt sjokk (D2), og vurder D1 og C3 med forverring etter PERT-vurdering, i tråd med AHA 2026 og Metodebok.</li>
+    </ul>
+
+    <h3>Hjertestans ved mistenkt eller påvist LE</h3>
+    <ol>
+      <li>AHLR etter vanlige retningslinjer.</li>
+      <li>Alteplase 0,6 mg/kg i.v. bolus (maks 50 mg). Kan gjentas etter 15 min (totalt maks 100 mg). Heparin 80 E/kg i.v. (maks 10 000 E) etter alteplase hvis ikke gitt.</li>
+      <li>Vedvarende stans eller tilbakevendende stans over 15 min: vurder VA-ECMO og deretter trombektomi.</li>
+      <li>AHLR i opptil 60–90 minutter etter trombolyse hvis ECMO ikke er aktuelt.</li>
+    </ol>
+    <p class="fotnote">Fra Metodebok (OUS). Lokal algoritme for St. Olavs hospital mangler i EQS 13970 og må avstemmes med hjertestansprosedyren. <span class="kilde-tag">MB</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span></p>
+
+    <h3>Overføring mellom sykehus</h3>
+    <p>Pasienter i C3–D kan vurderes overført til sykehus med avansert behandling (2b). Ustabile pasienter (E) skal ikke flyttes før de er stabilisert (3: skade). <span class="kilde-tag">AHA 2026</span></p>
+  </section>
+
+  <!-- ================= SPESIELLE ================= -->
+  <section class="fane" id="spesielle" hidden>
+    <h2 class="seksjonstit">Spesielle pasientgrupper</h2>
+    <div class="tabell-wrap">
+    <table>
+      <thead><tr><th>Gruppe</th><th>Anbefaling</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td>Gravide</td><td>LMWH (eller UFH) under hele svangerskapet og 6 uker etter fødsel, minst 3–6 måneder totalt. DOAK og warfarin er kontraindisert. Ved høy risiko: tverrfaglig vurdering med obstetriker. Trombolyse er relativt kontraindisert, men aktuelt ved livstruende tilstand. Kateterbehandling og ECMO er alternativer</td><td><span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (1, 3: skade)</span></td></tr>
+        <tr><td>Amming</td><td>LMWH, UFH eller warfarin. Ikke DOAK</td><td><span class="kilde-tag">AHA 2026 (1)</span> <span class="kilde-tag">EQS</span></td></tr>
+        <tr><td>Kreft</td><td>DOAK eller LMWH. LMWH ved høy blødningsrisiko (ikke-operert GI- eller urotelial kreft, trombocytopeni under kjemoterapi). Behandle så lenge kreften er aktiv</td><td><span class="kilde-tag">MB</span> <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026 (1A)</span></td></tr>
+        <tr><td>Hjernetumor eller hjernemetastaser</td><td>MB anbefaler LMWH. AHA 2026: <strong>DOAK kan vurderes framfor LMWH</strong> for å redusere intrakraniell blødning (2b)</td><td><span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></td></tr>
+        <tr><td>Antifosfolipidsyndrom</td><td>Warfarin ved trombotisk APS (1A). Ved bare ett positivt antistoff kan DOAK være et alternativ (2b). Rådfør hematolog</td><td><span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></td></tr>
+        <tr><td>Nyresykdom</td><td>CKD 2–3: DOAK framfor warfarin (1A). CKD 4–5: usikkert om apiksaban er bedre enn warfarin (2b). LMWH ved CrCl &lt;30: følg anti-Xa (2a)</td><td><span class="kilde-tag">AHA 2026</span></td></tr>
+        <tr><td>Leversykdom</td><td>Child-Pugh A: DOAK (2a). B: DOAK kan vurderes (2b). C: ikke DOAK (3: skade)</td><td><span class="kilde-tag">AHA 2026</span></td></tr>
+        <tr><td>Overvekt</td><td>KMI &gt;30: DOAK framfor warfarin (2a). KMI &gt;40 på LMWH: redusert dose kan vurderes (2b)</td><td><span class="kilde-tag">AHA 2026</span></td></tr>
+        <tr><td>Fertil alder</td><td>Gi råd om prevensjon og om hva som skjer med antikoagulasjonen ved graviditet (1). EQS fraråder kombinasjons-p-piller og østrogen etter LE. AHA: østrogen kan vurderes videreført mens pasienten står på antikoagulasjon (2b). Ved kraftig menstruasjonsblødning: hormonell behandling og bytte av preparat heller enn å stoppe antikoagulasjonen (2a)</td><td><span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <!-- ================= OPPFØLGING ================= -->
+  <section class="fane" id="oppfolging" hidden>
+    <h2 class="seksjonstit">Behandlingsvarighet og oppfølging</h2>
+
+    <h3>Varighet etter risikofaktor</h3>
+    <div class="tabell-wrap">
+    <table>
+      <thead><tr><th>Risikofaktor ved første LE</th><th>Residivrisiko</th><th>Varighet</th></tr></thead>
+      <tbody>
+        <tr><td>Stor, forbigående (kirurgi &gt;30 min, traume, brudd, sengeleie &gt;3 dager)</td><td>&lt;3 % per år</td><td>Stopp etter 3 måneder (AHA: 3–6 mnd, 1)</td></tr>
+        <tr><td>Liten, forbigående (kirurgi &lt;30 min, østrogen, graviditet, langreise &gt;6 t)</td><td>3–8 % per år</td><td>3 måneder eller lenger etter samvalg (2a)</td></tr>
+        <tr><td>Ingen kjent risikofaktor</td><td>3–8 % per år</td><td>Forlenget behandling (1A)</td></tr>
+        <tr><td>Vedvarende ikke-malign (IBD, autoimmun sykdom)</td><td>3–8 % per år</td><td>Forlenget behandling (1)</td></tr>
+        <tr><td>Aktiv kreft, ≥2 VTE uten stor forbigående årsak, APS</td><td>&gt;8 % per år</td><td>Forlenget behandling</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="fotnote">Etter ESC 2019 slik det er gjengitt i EQS 13970. Begrepene «provosert» og «uprovosert» brukes ikke lenger. <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></p>
+    <ul>
+      <li>Forlenget fase: <strong>halv dose apiksaban (2,5 mg × 2) eller rivaroksaban (10 mg × 1)</strong> (1A). Andre DOAK fortsetter i behandlingsdose. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS-DVT</span></li>
+      <li>Vurder nytte og risiko på nytt minst én gang i året (1). <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></li>
+      <li>Hvis pasienten ikke kan eller vil bruke antikoagulasjon: lavdose ASA er bedre enn ingenting (2a). <span class="kilde-tag">AHA 2026</span></li>
+      <li>Residiv under behandling: sjekk etterlevelse, dose og interaksjoner (1). Bytt legemiddelklasse (2a), eller gå til full dose hvis residivet kom på redusert dose (2a). Ved kreft på LMWH: øk dosen med 20–25 % (2a). <span class="kilde-tag">AHA 2026</span></li>
+    </ul>
+
+    <h3>Årsaksutredning</h3>
+    <ul>
+      <li><strong>Kreft:</strong> anamnese, klinisk undersøkelse, blodprøver og aldersadekvat screening (1A). Ikke rutinemessig CT eller PET-CT (3, A). Avgrenset malignitetsutredning som i EQS for DVT (Hb, leukocytter med differensialtelling, trombocytter, ALAT, ALP, GT, kreatinin, kalsium, PSA, SR, CRP, urinstiks, rtg thorax, mammografi og gynekologisk undersøkelse). CT bare ved funn. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS-DVT</span></li>
+      <li><strong>Trombofili:</strong> når svaret endrer behandlingen. EQS-DVT: under 40 år uten klar årsak, uvanlig lokalisasjon eller mistanke om APS. AHA: under 55 år eller familiær forekomst (2b). Konferer med Avdeling for blodsykdommer. <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026</span></li>
+    </ul>
+
+    <h3>Utskrivning</h3>
+    <ul>
+      <li>Kategori A–B kan behandles poliklinisk fra akuttmottaket (2a) hvis Hestia eller sPESI viser lav risiko, pasienten får antikoagulasjon med seg og rask oppfølging er sikret. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
+      <li>EQS: tidlig utskrivning ved PESI klasse I–II, vurderes fra dag 2. <span class="kilde-tag">EQS</span></li>
+      <li><strong>Epikrisen skal inneholde:</strong> risikofaktor (forbigående eller vedvarende), begrunnet varighet og dose, plan for kontroll, kreft- og trombofiliutredning, og hvem som har ansvaret. <span class="kilde-tag">EQS</span></li>
+      <li>Pasientinformasjon: sykdommen, behandlingen, blødningstegn, symptomer på residiv og når pasienten skal kontakte lege. <span class="kilde-tag">EQS</span></li>
+    </ul>
+
+    <h3>Oppfølgingsløp</h3>
+    <div class="tidslinje">
+      <div class="tl"><span class="tl-tid">Innen 1 uke</span><span>Telefon eller video: etterlevelse, bivirkninger, blødning og opplæring (1). <span class="kilde-tag forslag">Nytt i AHA 2026</span> (EQS-DVT: 1–2 uker. EQS-LE: fastlege etter 2–4 uker)</span></div>
+      <div class="tl"><span class="tl-tid">Innen 3 mnd</span><span>Klinisk kontroll: varighet av antikoagulasjon, behov for videre utredning og vedvarende symptomer (1). <span class="kilde-tag forslag">Nytt i AHA 2026</span>: Akuttpoliklinikken for B–C2, Lungepoliklinikken for C3–E og ved vedvarende symptomer</span></div>
+      <div class="tl"><span class="tl-tid">3–24 mnd</span><span>Spør om dyspné og funksjonsnedsettelse ved hver kontroll i minst 1 år (1). CTEPH oppstår hos 2–5 %, oftest innen 3–6 måneder</span></div>
+      <div class="tl"><span class="tl-tid">Årlig</span><span>Ved forlenget behandling: blodprøver, nyre- og leverfunksjon, dose, og fortsatt nytte og risiko. Fastlegen har ansvaret</span></div>
+    </div>
+
+    <h3>Vedvarende symptomer etter 3 måneder (CTEPD)</h3>
+    <ul>
+      <li>Utred for CTEPD ved dyspné eller funksjonsnedsettelse etter ≥3 måneder med antikoagulasjon (1).</li>
+      <li>Ekko <em>og</em> perfusjonsskintigrafi (V/Q eller V/Q SPECT), ikke ekko alene (2a). CPET kan utelukke CTEPD (2a). Gangtest kan kvantifisere funksjonsnedsettelsen (2b).</li>
+      <li>Fortsett antikoagulasjon til utredningen er ferdig (1).</li>
+      <li>CTEPD med pulmonal hypertensjon: henvis til senter med kompetanse (1). Er CTEPD utelukket: lungerehabilitering (1).</li>
+      <li>Kontroll-CT eller ny skintigrafi hos symptomfrie gir ingen nytte (3).</li>
+      <li>Screen for angst og depresjon (2a). Kompresjonsstrømpe ved reiser over 5 timer (2a). Unngå langreiser de første 4 ukene ved C2–E (2b).</li>
+    </ul>
+    <p class="fotnote"><span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></p>
+  </section>
+
+  <!-- ================= KILDER ================= -->
+  <section class="fane" id="kilder" hidden>
+    <h2 class="seksjonstit">Kilder og avvik</h2>
+    <h3>Kilder</h3>
+    <div class="ressurs-grid">
+      <div class="ressurs"><strong>[EQS] Lungeemboli – sykdom, utredning, behandling og oppfølging</strong><span class="kilde">St. Olavs hospital, EQS ID 13970, rev. 2.1 (2025). Tore Amundsen, godkjent av Eivind Brønstad</span></div>
+      <div class="ressurs"><strong>[EQS-ASP] Kateterbasert aspirasjon av lungeemboli</strong><span class="kilde">St. Olavs hospital, EQS ID 50719, rev. 1.0 (2026). Nina Kirksæther Aalberg, Tommy Arild Hammer, Siv Marit Jonli</span></div>
+      <div class="ressurs"><strong>[EQS-DVT] Utredning, logistikk og behandling av DVT</strong><span class="kilde">St. Olavs hospital, EQS ID 37226, rev. 2.3 (2026). Anne Sophie Von Krogh, Lars Erik Laugsand</span></div>
+      <div class="ressurs"><a href="https://metodebok.no/emne/nCgfDyy2/lungeemboli/indremedisin-(ous)" target="_blank" rel="noopener">[MB] Metodebok i indremedisin (OUS) – Lungeemboli</a><span class="kilde">v3.2, 12.12.2026</span></div>
+      <div class="ressurs"><a href="https://doi.org/10.1161/CIR.0000000000001415" target="_blank" rel="noopener">[AHA 2026] AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for Acute Pulmonary Embolism</a><span class="kilde">Creager MA et al. Circulation 2026;153:e977–e1051</span></div>
+      <div class="ressurs"><a href="https://doi.org/10.1093/eurheartj/ehz405" target="_blank" rel="noopener">[ESC 2019] ESC Guidelines for Acute Pulmonary Embolism</a><span class="kilde">Konstantinides SV et al. Eur Heart J 2020;41:543–603</span></div>
+    </div>
+
+    <h3>Hovedavvik mellom gjeldende EQS og AHA/ACC 2026</h3>
+    <div class="tabell-wrap">
+    <table>
+      <thead><tr><th>Tema</th><th>St. Olav i dag</th><th>AHA/ACC 2026</th></tr></thead>
+      <tbody>
+        <tr><td>Risikoklassifisering</td><td>ESC 2019 (lav / intermediær-lav / intermediær-høy / høy)</td><td>Kategori A–E med undergrupper og R-modifikator. Ny kategori D</td></tr>
+        <tr><td>PERT</td><td>Ingen formell PERT</td><td>Klasse 1 i C–E</td></tr>
+        <tr><td>Kateterbehandling</td><td>Bare ved sjokk (sBT &lt;90) og kontraindisert eller mislykket trombolyse</td><td>Likestilt førstelinje ved E1 (2a). Kan vurderes ved D1–D2 (2b)</td></tr>
+        <tr><td>Parenteral antikoagulasjon</td><td>UFH ved høy og intermediær-høy risiko</td><td>LMWH framfor UFH i C1–E1 (1)</td></tr>
+        <tr><td>Oral antikoagulasjon</td><td>Warfarin beskrevet som standard i EQS-LE</td><td>DOAK framfor warfarin (1), DOAK direkte i A–B (1)</td></tr>
+        <tr><td>D-dimer</td><td>Fast grense</td><td>Aldersjustert grense eller YEARS (2a)</td></tr>
+        <tr><td>CT-svar</td><td>Ingen fast mal</td><td>RV/LV-ratio som tall (1)</td></tr>
+        <tr><td>Laktat</td><td>Ikke eksplisitt</td><td>Klasse 1 i C–E</td></tr>
+        <tr><td>Poliklinisk behandling</td><td>Tidlig utskrivning fra dag 2</td><td>A–B direkte fra akuttmottak (2a)</td></tr>
+        <tr><td>Oppfølging</td><td>Fastlege etter 2–4 uker og 3 mnd</td><td>Kontakt innen 1 uke (1), kontroll innen 3 mnd (1), CTEPD-screening i ≥1 år (1)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>Endringslogg</h3>
+    <table class="liten">
+      <tr><td>21.12.2026</td><td>Første versjon. Laget av Claude for Håkon Olav Leira på grunnlag av EQS 13970, 50719 og 37226, Metodebok v3.2 og AHA/ACC 2026.</td></tr>
+    </table>
+  </section>
+
+</div>
+
+<footer>
+  Lungemedisinsk avdeling, St. Olavs hospital · Ansvarlig: Håkon Olav Leira · Oppdatert desember 2026 · Ikke pasientopplysninger på denne siden
+  <br><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a>
+</footer>
+<script>
+(function(){
+  const knapper = document.querySelectorAll('.faner button');
+  const faner = document.querySelectorAll('section.fane');
+  function vis(id, push){
+    if(!document.getElementById(id)) id='oversikt';
+    faner.forEach(f => f.hidden = (f.id !== id));
+    knapper.forEach(b => b.setAttribute('aria-selected', b.dataset.fane === id ? 'true':'false'));
+    if(push) history.replaceState(null,'','#'+id);
+  }
+  knapper.forEach(b => b.addEventListener('click', () => { vis(b.dataset.fane, true); window.scrollTo({top: document.querySelector('.faner').offsetTop - 4}); }));
+  document.querySelectorAll('[data-gaa]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); vis(a.dataset.gaa, true); window.scrollTo({top: document.querySelector('.faner').offsetTop - 4}); }));
+  vis(location.hash.replace('#','') || 'oversikt', false);
+  window.addEventListener('hashchange', () => vis(location.hash.replace('#',''), false));
+
+  // D-dimer
+  const ddA = document.getElementById('dd-alder'), ddV = document.getElementById('dd-verdi'), ddR = document.getElementById('dd-res');
+  function dd(){
+    const a = parseFloat(ddA.value), v = parseFloat(ddV.value);
+    const y = document.querySelectorAll('.dd-years:checked').length;
+    if(isNaN(a)){ ddR.textContent = 'Fyll inn alder og D-dimer.'; return; }
+    const alders = a > 50 ? a*10 : 500;
+    const years = y === 0 ? 1000 : 500;
+    let t = '<strong>Aldersjustert grense:</strong> ' + Math.round(alders) + ' µg/L' + (a<=50?' (fast grense 500 for alder ≤50)':'') +
+            '<br><strong>YEARS-grense:</strong> ' + years + ' µg/L (' + y + ' kriterier)';
+    if(!isNaN(v)){
+      t += '<br><br>D-dimer ' + v + ' µg/L er <strong>' + (v < alders ? 'under' : 'over') + '</strong> den aldersjusterte grensen og <strong>' + (v < years ? 'under' : 'over') + '</strong> YEARS-grensen.';
+      t += (v < alders || v < years) ? ' Under grensen utelukker LE uten bildediagnostikk ved lav eller middels sannsynlighet.' : ' Gå videre til CT lungearterier.';
+    }
+    ddR.innerHTML = t;
+  }
+  [ddA, ddV].forEach(e => e.addEventListener('input', dd));
+  document.querySelectorAll('.dd-years').forEach(e => e.addEventListener('change', dd));
+
+  // Kategori
+  const kalk = document.getElementById('kat-kalk'), res = document.getElementById('kat-res');
+  const farge = {A:'var(--ka)',B:'var(--kb)',C:'var(--kc)',D:'var(--kd)',E:'var(--ke)'};
+  const tiltak = {
+    A1:['DOAK. Poliklinisk behandling','Ingen reperfusjon (systemisk trombolyse: 3 skade)','Vurder om subsegmental LE uten DVT skal behandles (individuelt)'],
+    B1:['DOAK direkte (1)','Poliklinisk behandling eller tidlig utskrivning hvis Hestia/sPESI er negativ og oppfølging er sikret (2a)','Subsegmental: avklar DVT med UL hvis det endrer behandlingen'],
+    B2:['DOAK direkte (1)','Poliklinisk behandling eller tidlig utskrivning hvis Hestia/sPESI er negativ og oppfølging er sikret (2a)'],
+    C1:['LMWH framfor UFH (1), deretter DOAK','Innleggelse på sengepost','Mål troponin eller proBNP (1) og laktat (1). RV-vurdering (1)','Systemisk trombolyse: 3 skade. CDL/MT: 3 ingen nytte'],
+    C2:['LMWH framfor UFH (1), deretter DOAK','Innleggelse. Mål laktat (1)','PERT-vurdering (1)','Systemisk trombolyse: 3 skade'],
+    C3:['LMWH (1). Overvåkning','PERT-vurdering (1). MAP <80 kan tilsi opptrapping (2a)','Reperfusjon: usikker nytte (2b). Vurder ved forverring','Unngå intubasjon og dyp sedasjon (3 skade)'],
+    D1:['LMWH, eller UFH hvis prosedyre er nær','HMI eller intensiv. PERT (1)','Systemisk trombolyse, CDL, MT eller kirurgi kan vurderes (2b)','Væske kan vurderes ved lav preload (2b)'],
+    D2:['LMWH, eller UFH hvis prosedyre er nær','HMI eller intensiv. PERT (1)','Vasopressor eller inotropi (1)','Systemisk trombolyse, CDL, MT eller kirurgi kan vurderes (2b)','St. Olav: kateteraspirasjon er i dag ikke indisert uten sBT <90 (EQS 50719)'],
+    E1:['UFH eller LMWH. Vasopressor eller inotropi (1)','HMI eller intensiv. PERT (1). Ikke flytt pasienten før stabilisering','Systemisk trombolyse, CDL, MT eller kirurgi (2a)','Ved kontraindikasjon eller mislykket trombolyse: kateteraspirasjon (EQS 50719)'],
+    E2:['UFH eller LMWH. Vasopressor eller inotropi (1)','Systemisk trombolyse (2a). VA-ECMO (2a)','Hjertestans: alteplase 0,6 mg/kg (maks 50 mg), vurder ECMO etter 15 min','Kirurgi uten mekanisk sirkulasjonsstøtte: 3 ingen nytte']
+  };
+  const esc = {A1:'Lav',B1:'Lav',B2:'Lav',C1:'Intermediær-lav',C2:'Intermediær-lav',C3:'Intermediær-høy',D1:'Intermediær-høy (forbigående hypotensjon)',D2:'Intermediær-høy / normotensivt sjokk',E1:'Høy',E2:'Høy (hjertestans eller refraktært sjokk)'};
+  function kat(){
+    const pres = kalk.querySelector('input[name=presentasjon]:checked').value;
+    const spesi = kalk.querySelectorAll('.spesi:checked').length;
+    const rv = document.getElementById('k-rv').checked, bio = document.getElementById('k-bio').checked;
+    const sub = document.getElementById('k-subseg').checked, cit = document.getElementById('k-cit').checked;
+    const hemo = kalk.querySelector('input[name=hemo]:checked').value;
+    const resp = parseInt(kalk.querySelector('input[name=resp]:checked').value);
+    let k;
+    if(hemo==='e2') k='E2'; else if(hemo==='e1') k='E1'; else if(hemo==='d2') k='D2'; else if(hemo==='d1') k='D1';
+    else if(resp>=3) k='E1';
+    else if(pres==='tilfeldig' && spesi===0 && !rv && !bio) k='A1';
+    else if(spesi===0 && !rv && !bio) k = sub ? 'B1' : 'B2';
+    else if(rv && bio) k='C3';
+    else if(rv || bio) k='C2';
+    else k='C1';
+    // R-modifikator
+    const grp = k[0];
+    let R = false, merk = '';
+    if(grp==='C' && resp>=1) R = true;
+    if(grp==='D' && resp>=2) R = true;
+    if(grp==='E' && resp>=3) R = true;
+    if((grp==='A'||grp==='B') && resp>=1) merk = 'Pasienten trenger oksygen. Vurder om kategori B er riktig. AHA definerer R-modifikatoren for C–E.';
+    if(resp>=3 && hemo==='0') merk = 'NIV eller respirator uten hypotensjon: respirasjonssvikt. Klassifiseres her som E-R etter skjønn.';
+    if(grp==='C' && resp===0 && spesi===0 && (rv||bio)) merk = 'sPESI er 0, men RV eller biomarkør er unormal. AHA bruker alvorlighetsskår for å skille B fra C. Her er pasienten plassert i C.';
+    const navn = k + (R?'R':'');
+    let liste = tiltak[k].slice();
+    if(cit && (k==='C3'||grp==='D'||grp==='E')) liste.unshift('Clot-in-transit: avansert behandling framfor antikoagulasjon alene (2a)');
+    else if(cit) liste.unshift('Clot-in-transit: regnes som høy risiko i Metodebok. Diskuter med PERT');
+    res.innerHTML = '<span class="katnavn" style="background:'+farge[grp]+';color:'+((grp==='D'||grp==='E')?'#fff':'#111')+'">'+navn+'</span>' +
+      ' sPESI '+spesi+' · ESC 2019: '+esc[k] +
+      (merk?'<div class="fotnote" style="margin-top:.4rem">'+merk+'</div>':'') +
+      '<ul>'+liste.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+  }
+  kalk.addEventListener('change', kat);
+  kat();
+})();
+</script>
+</body>
+</html>
