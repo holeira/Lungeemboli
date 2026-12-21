@@ -193,7 +193,19 @@
     <a class="kb kb-intern" href="metodebok/">EQS mot Metodebok →</a>
   </div>
 
-  <section id="flytskjema" aria-label="Flytskjema">
+  <nav class="faner" role="tablist" aria-label="Kapitler">
+    <button role="tab" data-fane="flytskjema" aria-selected="true">Flytskjema</button>
+    <button role="tab" data-fane="oversikt">Tabelloversikt</button>
+    <button role="tab" data-fane="diagnostikk">Diagnostikk</button>
+    <button role="tab" data-fane="kategori">Kategori A–E</button>
+    <button role="tab" data-fane="behandling">Antikoagulasjon</button>
+    <button role="tab" data-fane="avansert">Avansert behandling og PERT</button>
+    <button role="tab" data-fane="spesielle">Spesielle grupper</button>
+    <button role="tab" data-fane="oppfolging">Varighet og oppfølging</button>
+    <button role="tab" data-fane="kilder">Kilder og avvik</button>
+  </nav>
+
+  <section class="fane" id="flytskjema" aria-label="Flytskjema">
     <h2 class="seksjonstit">Flytskjema: mistanke om lungeemboli</h2>
     <p class="fotnote" style="margin-top:-.5rem">Bygget etter AHA/ACC 2026-kategoriene A–E. Behandlingen følger EQS på St. Olavs hospital, og AHA-endringer er merket med <span class="nyaha">Nytt AHA</span>. Klikk på en boks for detaljer.</p>
 
@@ -339,28 +351,10 @@
     </a>
   </section>
 
-  <nav class="faner" role="tablist" aria-label="Kapitler">
-    <button role="tab" data-fane="oversikt" aria-selected="true">Tabelloversikt</button>
-    <button role="tab" data-fane="diagnostikk">Diagnostikk</button>
-    <button role="tab" data-fane="kategori">Kategori A–E</button>
-    <button role="tab" data-fane="behandling">Antikoagulasjon</button>
-    <button role="tab" data-fane="avansert">Avansert behandling og PERT</button>
-    <button role="tab" data-fane="spesielle">Spesielle grupper</button>
-    <button role="tab" data-fane="oppfolging">Varighet og oppfølging</button>
-    <button role="tab" data-fane="kilder">Kilder og avvik</button>
-  </nav>
 
   <!-- ================= OVERSIKT ================= -->
   <section class="fane" id="oversikt">
-    <h2 class="seksjonstit">Fra mistanke til tiltak</h2>
-    <ol class="flyt">
-      <li><strong>Hemodynamisk ustabil?</strong> Systolisk BT under 90 mmHg, vasopressorbehov eller hjertestans: start UFH-bolus, ekko ved sengen, tilkall erfaren overlege og PERT. Ikke vent på CT hvis ekko viser RV-belastning og CT ikke er trygt. <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
-      <li><strong>Stabil: vurder pretestsannsynlighet</strong> med Wells eller Geneva. <a href="#diagnostikk" data-gaa="diagnostikk">Diagnostikk →</a></li>
-      <li><strong>Lav eller middels sannsynlighet:</strong> D-dimer. Under grensen betyr ingen bildediagnostikk. Bruk aldersjustert grense: under 0,50 mg/L FEU før 50 år, alder × 0,01 mg/L fra 50 til 80 år og 0,80 mg/L over 80 år (mg/L FEU). Ta prøven før LMWH gis. <span class="kilde-tag">Norsk lab</span> <span class="kilde-tag">AHA 2026 (2a)</span></li>
-      <li><strong>Høy sannsynlighet eller positiv D-dimer:</strong> CT lungearterier. Start LMWH under utredning ved moderat eller høy mistanke og akseptabel blødningsrisiko.</li>
-      <li><strong>Påvist LE: klassifiser</strong> etter AHA/ACC-kategori A–E med sPESI, RV på ekko eller CT, troponin eller proBNP og laktat. <a href="#kategori" data-gaa="kategori">Kalkulator →</a></li>
-      <li><strong>Behandle etter kategori</strong> (tabellen under), og planlegg varighet og oppfølging før utskrivning.</li>
-    </ol>
+    <h2 class="seksjonstit">Tabelloversikt: kategori og behandling</h2>
 
     <div class="tabell-wrap">
     <table class="kat-tabell">
@@ -804,14 +798,14 @@
   const knapper = document.querySelectorAll('.faner button');
   const faner = document.querySelectorAll('section.fane');
   function vis(id, push){
-    if(!document.getElementById(id)) id='oversikt';
+    if(!document.getElementById(id) || !document.getElementById(id).classList.contains('fane')) id='flytskjema';
     faner.forEach(f => f.hidden = (f.id !== id));
     knapper.forEach(b => b.setAttribute('aria-selected', b.dataset.fane === id ? 'true':'false'));
     if(push) history.replaceState(null,'','#'+id);
   }
   knapper.forEach(b => b.addEventListener('click', () => { vis(b.dataset.fane, true); window.scrollTo({top: document.querySelector('.faner').offsetTop - 4}); }));
   document.querySelectorAll('[data-gaa]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); vis(a.dataset.gaa, true); window.scrollTo({top: document.querySelector('.faner').offsetTop - 4}); }));
-  vis(location.hash.replace('#','') || 'oversikt', false);
+  vis(location.hash.replace('#','') || 'flytskjema', false);
   window.addEventListener('hashchange', () => vis(location.hash.replace('#',''), false));
 
   // D-dimer
