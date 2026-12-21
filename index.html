@@ -143,7 +143,7 @@
     <ol class="flyt">
       <li><strong>Hemodynamisk ustabil?</strong> Systolisk BT under 90 mmHg, vasopressorbehov eller hjertestans: start UFH-bolus, ekko ved sengen, tilkall erfaren overlege og PERT. Ikke vent på CT hvis ekko viser RV-belastning og CT ikke er trygt. <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
       <li><strong>Stabil: vurder pretestsannsynlighet</strong> med Wells eller Geneva. <a href="#diagnostikk" data-gaa="diagnostikk">Diagnostikk →</a></li>
-      <li><strong>Lav eller middels sannsynlighet:</strong> D-dimer. Under grensen betyr ingen bildediagnostikk. Aldersjustert grense (alder × 10 µg/L) <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
+      <li><strong>Lav eller middels sannsynlighet:</strong> D-dimer. Under grensen betyr ingen bildediagnostikk. Bruk aldersjustert grense: under 0,50 mg/L FEU før 50 år, alder × 0,01 mg/L fra 50 til 80 år og 0,80 mg/L over 80 år. <span class="kilde-tag">Norsk lab</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
       <li><strong>Høy sannsynlighet eller positiv D-dimer:</strong> CT lungearterier. Start LMWH under utredning ved moderat eller høy mistanke og akseptabel blødningsrisiko.</li>
       <li><strong>Påvist LE: klassifiser</strong> etter AHA/ACC-kategori A–E med sPESI, RV på ekko eller CT, troponin eller proBNP og laktat. <a href="#kategori" data-gaa="kategori">Kalkulator →</a></li>
       <li><strong>Behandle etter kategori</strong> (tabellen under), og planlegg varighet og oppfølging før utskrivning.</li>
@@ -207,15 +207,15 @@
     <ul>
       <li>Normal D-dimer har høy negativ prediktiv verdi ved lav eller middels pretestsannsynlighet. Ved høy sannsynlighet: CT uansett D-dimer. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></li>
       <li>Ved infeksjon eller inflammasjon er D-dimer ofte forhøyet. Vurder om LE fortsatt er sannsynlig før CT. <span class="kilde-tag">EQS</span></li>
-      <li><strong>Aldersjustert grense</strong> (alder × 10 µg/L FEU for pasienter over 50 år) utelukker LE ved lav eller middels sannsynlighet (2a). <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
-      <li><strong>YEARS</strong> (2a): har pasienten ingen av 1) kliniske tegn på DVT, 2) hemoptyse, 3) LE som mest sannsynlige diagnose, er grensen 1000 µg/L. Med ett eller flere kriterier er grensen 500 µg/L. <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>Aldersjustert beslutningsgrense</strong> (norsk laboratoriepraksis): <strong>under 50 år: 0,50 mg/L FEU · 50–80 år: alder × 0,01 mg/L FEU · over 80 år: 0,80 mg/L FEU.</strong> D-dimer under grensen utelukker LE ved lav eller middels sannsynlighet. AHA 2026 anbefaler aldersjustering (alder × 0,01 mg/L over 50 år, uten øvre tak) som 2a. Grensene er hentet fra Metodebok laboratoriefag (Sykehuset i Vestfold). Sjekk hvilke grenser laboratoriet på St. Olav oppgir. <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>YEARS</strong> (2a): har pasienten ingen av 1) kliniske tegn på DVT, 2) hemoptyse, 3) LE som mest sannsynlige diagnose, er grensen 1,0 mg/L FEU. Med ett eller flere kriterier er grensen 0,5 mg/L FEU. <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
     </ul>
 
     <div class="kalk" id="ddimer-kalk">
       <h3>Kalkulator: D-dimer-grense</h3>
       <div class="kalk-rad">
         <label>Alder <input type="number" id="dd-alder" min="18" max="110" placeholder="år"></label>
-        <label>D-dimer (µg/L FEU) <input type="number" id="dd-verdi" min="0" placeholder="µg/L"></label>
+        <label>D-dimer (mg/L FEU) <input type="number" id="dd-verdi" min="0" step="0.01" placeholder="mg/L"></label>
       </div>
       <fieldset><legend>YEARS-kriterier</legend>
         <label><input type="checkbox" class="dd-years"> Kliniske tegn på DVT</label>
@@ -223,7 +223,7 @@
         <label><input type="checkbox" class="dd-years"> LE er mest sannsynlige diagnose</label>
       </fieldset>
       <div class="resultat" id="dd-res" aria-live="polite">Fyll inn alder og D-dimer.</div>
-      <p class="fotnote">Gjelder bare hemodynamisk stabile pasienter med lav eller middels klinisk sannsynlighet. Sjekk at laboratoriet oppgir FEU og hvilken enhet som brukes (µg/L eller mg/L).</p>
+      <p class="fotnote">Gjelder bare hemodynamisk stabile pasienter med lav eller middels klinisk sannsynlighet. Svaret oppgis i mg/L FEU i norske laboratorier. Sterkt forhøyede verdier (&gt;2 mg/L) sees ved tromboemboliske tilstander og DIC. D-dimer stiger gjennom svangerskapet og er vanskelig å tolke hos gravide.</p>
     </div>
 
     <h3>Bildediagnostikk</h3>
@@ -553,7 +553,7 @@
         <tr><td>Kateterbehandling</td><td>Bare ved sjokk (sBT &lt;90) og kontraindisert eller mislykket trombolyse</td><td>Høy risiko og normotensivt sjokk ved kontraindisert eller mislykket trombolyse. Kan vurderes ved intermediær-høy risiko</td><td>Likestilt førstelinje ved E1 (2a). Kan vurderes ved D1–D2 (2b)</td></tr>
         <tr><td>Parenteral antikoagulasjon</td><td>UFH ved høy og intermediær-høy risiko</td><td>Dalteparin 100–120 E/kg × 2. UFH når reperfusjon kan bli aktuelt</td><td>LMWH framfor UFH i C1–E1 (1)</td></tr>
         <tr><td>Oral antikoagulasjon</td><td>Warfarin beskrevet som standard i EQS-LE</td><td>DOAK. DOAK direkte bare individuelt ved lav risiko</td><td>DOAK framfor warfarin (1), DOAK direkte i A–B (1)</td></tr>
-        <tr><td>D-dimer</td><td>Fast grense</td><td>Fast grense</td><td>Aldersjustert grense eller YEARS (2a)</td></tr>
+        <tr><td>D-dimer</td><td>Aldersjustering ikke omtalt i EQS 13970</td><td>Ikke omtalt i lungeemboli-kapitlet. Laboratoriefag-kapitlet bruker aldersjustert grense</td><td>Aldersjustert grense (2a, uten tak over 80 år) eller YEARS (2a)</td></tr>
         <tr><td>CT-svar</td><td>Ingen fast mal</td><td>Ikke omtalt</td><td>RV/LV-ratio som tall (1)</td></tr>
         <tr><td>Laktat</td><td>Ikke eksplisitt</td><td>Ved mistanke om normotensivt sjokk</td><td>Klasse 1 i C–E</td></tr>
         <tr><td>Poliklinisk behandling</td><td>Tidlig utskrivning fra dag 2</td><td>Ikke omtalt</td><td>A–B direkte fra akuttmottak (2a)</td></tr>
@@ -564,6 +564,7 @@
 
     <h3>Endringslogg</h3>
     <table class="liten">
+      <tr><td>21.12.2026</td><td>D-dimer justert til norske beslutningsgrenser i mg/L FEU (0,50 / alder × 0,01 / 0,80).</td></tr>
       <tr><td>21.12.2026</td><td>Avvik mot Metodebok (OUS) merket i grønne bokser og i avvikstabellen.</td></tr>
       <tr><td>21.12.2026</td><td>Første versjon. Laget av Claude for Håkon Olav Leira på grunnlag av EQS 13970, 50719 og 37226, Metodebok v3.2 og AHA/ACC 2026.</td></tr>
     </table>
@@ -596,12 +597,13 @@
     const a = parseFloat(ddA.value), v = parseFloat(ddV.value);
     const y = document.querySelectorAll('.dd-years:checked').length;
     if(isNaN(a)){ ddR.textContent = 'Fyll inn alder og D-dimer.'; return; }
-    const alders = a > 50 ? a*10 : 500;
-    const years = y === 0 ? 1000 : 500;
-    let t = '<strong>Aldersjustert grense:</strong> ' + Math.round(alders) + ' µg/L' + (a<=50?' (fast grense 500 for alder ≤50)':'') +
-            '<br><strong>YEARS-grense:</strong> ' + years + ' µg/L (' + y + ' kriterier)';
+    const alders = a < 50 ? 0.5 : (a > 80 ? 0.8 : a*0.01);
+    const years = y === 0 ? 1.0 : 0.5;
+    const f = x => x.toFixed(2).replace('.',',');
+    let t = '<strong>Aldersjustert grense:</strong> ' + f(alders) + ' mg/L FEU' + (a<50?' (fast grense under 50 år)':(a>80?' (tak 0,80 over 80 år)':'')) +
+            '<br><strong>YEARS-grense:</strong> ' + f(years) + ' mg/L FEU (' + y + ' kriterier)';
     if(!isNaN(v)){
-      t += '<br><br>D-dimer ' + v + ' µg/L er <strong>' + (v < alders ? 'under' : 'over') + '</strong> den aldersjusterte grensen og <strong>' + (v < years ? 'under' : 'over') + '</strong> YEARS-grensen.';
+      t += '<br><br>D-dimer ' + f(v) + ' mg/L er <strong>' + (v < alders ? 'under' : 'over') + '</strong> den aldersjusterte grensen og <strong>' + (v < years ? 'under' : 'over') + '</strong> YEARS-grensen.';
       t += (v < alders || v < years) ? ' Under grensen utelukker LE uten bildediagnostikk ved lav eller middels sannsynlighet.' : ' Gå videre til CT lungearterier.';
     }
     ddR.innerHTML = t;
