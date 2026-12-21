@@ -29,6 +29,8 @@
   .obs { background:var(--lysgul); border-left:4px solid #d97706; border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
   .fotnote { font-size:.8rem; color:#64748b; margin:.3rem 0 .8rem; }
   .kilde-tag { display:inline-block; background:#eef2f7; color:#475569; border-radius:4px; font-size:.7rem; font-weight:600; padding:0 .4rem; margin-left:.15rem; white-space:nowrap; vertical-align:1px; }
+  .kilde-tag.mb { background:#ccfbf1; color:#0f766e; }
+  .mb-avvik { display:block; margin-top:.3rem; padding:.25rem .5rem; border-left:3px solid #14b8a6; background:#f0fdfa; font-size:.84rem; border-radius:3px; }
   .kilde-tag.forslag { background:#ede9fe; color:#5b21b6; }
   /* faner */
   .faner { display:flex; flex-wrap:wrap; gap:.35rem; margin:1.2rem 0 .5rem; position:sticky; top:0; background:#f8fafc; padding:.5rem 0; z-index:5; border-bottom:1px solid var(--kant); }
@@ -122,7 +124,7 @@
 
 <div class="container">
 
-  <div class="obs"><strong>Slik leser du siden.</strong> Teksten følger gjeldende prosedyrer på St. Olavs hospital: EQS ID 13970 (lungeemboli), 50719 (kateterbasert aspirasjon) og 37226 (DVT). Der de nye amerikanske retningslinjene (AHA/ACC 2026) anbefaler noe annet eller nytt, er det merket <span class="kilde-tag forslag">Nytt i AHA 2026</span>. Disse punktene er ikke innført i EQS ennå. Siden er et oppslagsverk og erstatter ikke EQS.</div>
+  <div class="obs"><strong>Slik leser du siden.</strong> Teksten følger gjeldende prosedyrer på St. Olavs hospital: EQS ID 13970 (lungeemboli), 50719 (kateterbasert aspirasjon) og 37226 (DVT). Der de nye amerikanske retningslinjene (AHA/ACC 2026) anbefaler noe annet eller nytt, er det merket <span class="kilde-tag forslag">Nytt i AHA 2026</span>. Disse punktene er ikke innført i EQS ennå. Der Metodebok i indremedisin (OUS) avviker fra vår EQS, står det i en grønn boks merket <span class="kilde-tag mb">Ulikt i Metodebok</span>. Siden er et oppslagsverk og erstatter ikke EQS.</div>
 
   <nav class="faner" role="tablist" aria-label="Kapitler">
     <button role="tab" data-fane="oversikt" aria-selected="true">Hurtigoversikt</button>
@@ -184,7 +186,7 @@
           <tr><td>Smerte ved palpasjon av dype vener og ensidig ødem</td><td>1</td></tr>
           <tr><td>Alder &gt;65 år</td><td>1</td></tr>
         </table>
-        <p class="fotnote">0–1 lav, 2–4 middels, ≥5 høy. Puls ≥95 gir 2 poeng i den validerte skåren. <span class="kilde-tag">ESC 2019</span></p>
+        <p class="fotnote">0–1 lav, 2–4 middels, ≥5 høy. Puls ≥95 gir 2 poeng i den validerte skåren. <span class="kilde-tag">ESC 2019</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Bruker forenklet Geneva som førstevalg sammen med Wells. Tabellen i Metodebok kan leses som om puls ≥95 gir bare 1 poeng, og punktet om ømhet og ødem mangler.</span></p>
       </div>
       <div class="kort">
         <h3>Wells (LE)</h3>
@@ -231,13 +233,13 @@
       <li><strong>UL vener underekstremitet</strong> kan være første undersøkelse ved symptomer på DVT. Etter negativ CT gir den ingen tilleggsverdi (3). <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
       <li>Ekko skal ikke brukes til å bekrefte eller avkrefte LE hos stabile pasienter (3), men er sentralt hos ustabile og til risikovurdering. <span class="kilde-tag">AHA 2026</span></li>
       <li><strong>CT-svaret bør angi RV/LV-ratio som tall</strong> (1) og eventuelle kroniske tegn som webs, retraksjon og bronkialarteriedilatasjon (2b). <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
-      <li>Rtg thorax er i EQS anbefalt før CT. AHA omtaler det bare ved graviditet. <span class="kilde-tag">EQS</span></li>
+      <li>Rtg thorax er i EQS anbefalt før CT. AHA omtaler det bare ved graviditet. <span class="kilde-tag">EQS</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Ved mistanke om LE skal CT rekvireres direkte. Rtg thorax bare differensialdiagnostisk.</span></li>
     </ul>
 
     <h3>Graviditet</h3>
     <ul>
       <li>Skåringssystemene er ikke validert for gravide, og D-dimer stiger normalt i svangerskapet. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></li>
-      <li>Ved DVT-symptomer: start med UL vener underekstremitet. Ellers CT eller V/Q SPECT. <span class="kilde-tag">EQS</span></li>
+      <li>Ved DVT-symptomer: start med UL vener underekstremitet. Ellers CT eller V/Q SPECT. <span class="kilde-tag">EQS</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Utreder gravide på klinisk mistanke direkte med CT lungearterier.</span></li>
       <li>Graviditetstilpasset YEARS kan brukes (2b). Ved normal rtg thorax er lavdose-CT rimelig framfor perfusjonsskintigrafi (2a). <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="kilde-tag">AHA 2026</span></li>
     </ul>
   </section>
@@ -304,7 +306,7 @@
       <li>Kategori C: minst én hjertemarkør, troponin eller BNP/proBNP (1).</li>
       <li><strong>Kategori C–E: laktat, venøst eller arterielt (1).</strong> <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
       <li>Kategori C–D: RV-vurdering (1). Ekko foretrekkes framfor CT til risikovurdering (2a).</li>
-      <li>Kategori C3: MAP &lt;80 mmHg kan tyde på behov for opptrapping (2a). NEWS2 kan brukes til å fange opp forverring (2b).</li>
+      <li>Kategori C3: MAP &lt;80 mmHg kan tyde på behov for opptrapping (2a). NEWS2 kan brukes til å fange opp forverring (2b). <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Normotensivt sjokk (høy laktat, nedsatt kapillærfylning, lav diurese) og trombe i høyre hjertehalvdel eller i PFO regnes som høyrisikogruppe.</span></li>
       <li>Kvantifisering av trombebyrde gir ikke tilleggsinformasjon i A–C (3).</li>
     </ul>
   </section>
@@ -317,7 +319,7 @@
 
     <h3>Under utredning</h3>
     <ul>
-      <li>Moderat eller høy mistanke: start LMWH i terapeutisk dose mens du venter på CT, hvis blødningsrisikoen er akseptabel. Lav mistanke: vent til diagnosen er stilt. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (2a)</span></li>
+      <li>Moderat eller høy mistanke: start LMWH i terapeutisk dose mens du venter på CT, hvis blødningsrisikoen er akseptabel. Lav mistanke: vent til diagnosen er stilt. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (2a)</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Dalteparin 100–120 E/kg × 2. DOAK direkte bare etter individuell vurdering ved perifer LE og lav risiko. UFH-infusjon når trombolyse eller trombektomi kan bli aktuelt.</span></li>
       <li>Ustabil pasient: UFH-bolus 5000–7500 E i.v. (ta APTT før), mens trombolyse eller kateterbehandling vurderes. <span class="kilde-tag">MB</span></li>
       <li>O₂ ved behov. High-flow (HFNC) er bedre enn vanlig nesekateter ved moderat til alvorlig hypoksi (2a). Vær forsiktig med O₂ ved alvorlig KOLS. <span class="kilde-tag">EQS</span> <span class="kilde-tag">AHA 2026</span></li>
     </ul>
@@ -346,7 +348,7 @@
         <tr><td>Enoksaparin (Klexane)</td><td>1 mg/kg × 2 eller 1,5 mg/kg × 1 s.c.</td><td>KMI &gt;40: redusert dose kan vurderes (AHA 2b)</td></tr>
         <tr><td>Apiksaban (Eliquis)</td><td>10 mg × 2 i 7 dager, deretter 5 mg × 2</td><td>Forlenget fase: 2,5 mg × 2</td></tr>
         <tr><td>Rivaroksaban (Xarelto)</td><td>15 mg × 2 i 21 dager, deretter 20 mg × 1</td><td>Forlenget fase: 10 mg × 1</td></tr>
-        <tr><td>Edoksaban (Lixiana)</td><td>60 mg × 1 etter minst 5 dager LMWH</td><td>Dosereduksjon ved nyresvikt og lav vekt</td></tr>
+        <tr><td>Edoksaban (Lixiana)</td><td>60 mg × 1 etter minst 5 dager LMWH</td><td>Dosereduksjon ved nyresvikt og lav vekt <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Startes etter 6 døgn med LMWH.</span></td></tr>
         <tr><td>Dabigatran (Pradaxa)</td><td>150 mg × 2 etter minst 5 dager LMWH</td><td>Obs nyrefunksjon</td></tr>
         <tr><td>Warfarin (Marevan)</td><td>7,5 mg dag 1 og 2, deretter etter INR (2,0–3,0)</td><td>Overlapp med LMWH i minst 5 dager og INR &gt;2 i 24 timer. Brukes ved APS og Child-Pugh C</td></tr>
         <tr><td>UFH</td><td>Bolus 80 E/kg (5000–7500 E), deretter infusjon etter APTT</td><td>Se e-håndbok for infusjonsskjema</td></tr>
@@ -357,7 +359,7 @@
 
     <h3>Støttebehandling ved sirkulatorisk påvirkning</h3>
     <ul>
-      <li>Væske: høyst 0,5 L krystalloid de første 30 minuttene. For mye volum kan forverre høyre ventrikkelsvikt. AHA: væske kan vurderes ved D1–D2 med lav preload (2b). <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li>Væske: høyst 0,5 L krystalloid de første 30 minuttene. For mye volum kan forverre høyre ventrikkelsvikt. AHA: væske kan vurderes ved D1–D2 med lav preload (2b). <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Står bare i Metodebok, ikke i EQS 13970: noradrenalin som førstevalg, vasopressin kan vurderes, og advarsel om at NIV og respirator kan gi hypotensjon.</span></li>
       <li>Vasopressor eller inotropi ved kardiogent sjokk, D2–E2 (1): noradrenalin først, eventuelt sammen med dobutamin. Vasopressin kan vurderes. <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></li>
       <li>Inhalerte pulmonale vasodilatorer kan vurderes i C2–E (2b). <span class="kilde-tag">AHA 2026</span></li>
       <li><strong>Unngå intubasjon og dyp sedasjon i C–E</strong> med mindre det er klinisk nødvendig (3: skade). Ha vasopressor, inotropi og helst VA-ECMO klart ved intubasjon (1). NIV og overtrykk kan gi hypotensjon. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">MB</span></li>
@@ -393,7 +395,7 @@
     <h3>Systemisk trombolyse</h3>
     <ul>
       <li><strong>Alteplase (Actilyse) 10 mg bolus over 1–2 min, deretter 90 mg i.v. over 2 timer.</strong> Vekt under 65 kg: høyst 1,5 mg/kg totalt. Best effekt innen 48 timer, men kan gis senere. <span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span></li>
-      <li>Halv dose (10 mg + 40 mg over 2 timer) kan vurderes ved relative kontraindikasjoner eller høy alder. <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (2b)</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span></li>
+      <li>Halv dose (10 mg + 40 mg over 2 timer) kan vurderes ved relative kontraindikasjoner eller høy alder. <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (2b)</span> <span class="kilde-tag forslag">Nytt i AHA 2026</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Står i Metodebok, ikke i EQS 13970. Metodebok angir også maks 1,5 mg/kg ved vekt under 65 kg.</span></li>
       <li>Ved trombolyse eller kateterbehandling: overvåkning på intensiv eller HMI (1). <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></li>
       <li>Etter trombolyse: LMWH (dalteparin 100 E/kg × 2) når det ikke er blødning og pasienten er stabil. Alternativt UFH-infusjon. <span class="kilde-tag">MB</span></li>
       <li>Blødning: stopp infusjonen. Vurder traneksamsyre, plasma og protamin hvis heparin er gitt. <span class="kilde-tag">MB</span></li>
@@ -432,7 +434,7 @@
       <li>Ved uttalt livstruende sjokk vurderes ECMO først og deretter aspirasjon, eller aspirasjon direkte. <span class="kilde-tag">EQS-ASP</span></li>
       <li>Utføres av intervensjonsradiolog på angiolab via vena femoralis med 12–24 F kateter, med anestesistøtte og våken pasient. Effekten vurderes med trykkmåling i lungearterien og/eller ekko underveis. <span class="kilde-tag">EQS-ASP</span></li>
       <li>Etterpå: flatt sengeleie i 2–4 timer og observasjon på overvåkning eller intensiv. <span class="kilde-tag">EQS-ASP</span></li>
-      <li><span class="kilde-tag forslag">Nytt i AHA 2026</span>: Utvid indikasjonen til å omfatte normotensivt sjokk (D2), og vurder D1 og C3 med forverring etter PERT-vurdering, i tråd med AHA 2026 og Metodebok.</li>
+      <li><span class="kilde-tag forslag">Nytt i AHA 2026</span>: Utvid indikasjonen til å omfatte normotensivt sjokk (D2), og vurder D1 og C3 med forverring etter PERT-vurdering, i tråd med AHA 2026 og Metodebok. <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Trombektomi ved høy risiko og ved normotensivt sjokk når trombolyse er kontraindisert eller ikke har virket. Kan også vurderes ved intermediær-høy risiko uten effekt av antikoagulasjon, planlagt på dagtid. Ekko og CT skal foreligge.</span></li>
     </ul>
 
     <h3>Hjertestans ved mistenkt eller påvist LE</h3>
@@ -457,7 +459,7 @@
       <tbody>
         <tr><td>Gravide</td><td>LMWH (eller UFH) under hele svangerskapet og 6 uker etter fødsel, minst 3–6 måneder totalt. DOAK og warfarin er kontraindisert. Ved høy risiko: tverrfaglig vurdering med obstetriker. Trombolyse er relativt kontraindisert, men aktuelt ved livstruende tilstand. Kateterbehandling og ECMO er alternativer</td><td><span class="kilde-tag">EQS</span> <span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026 (1, 3: skade)</span></td></tr>
         <tr><td>Amming</td><td>LMWH, UFH eller warfarin. Ikke DOAK</td><td><span class="kilde-tag">AHA 2026 (1)</span> <span class="kilde-tag">EQS</span></td></tr>
-        <tr><td>Kreft</td><td>DOAK eller LMWH. LMWH ved høy blødningsrisiko (ikke-operert GI- eller urotelial kreft, trombocytopeni under kjemoterapi). Behandle så lenge kreften er aktiv</td><td><span class="kilde-tag">MB</span> <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026 (1A)</span></td></tr>
+        <tr><td>Kreft</td><td>DOAK eller LMWH. LMWH ved høy blødningsrisiko (ikke-operert GI- eller urotelial kreft, trombocytopeni under kjemoterapi). Behandle så lenge kreften er aktiv</td><td><span class="kilde-tag">MB</span> <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026 (1A)</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> LMWH ved hjernemetastaser og kreft med økt blødningsrisiko, LMWH til høyrisikopasienter for tromboemboli og DOAK til lavrisikopasienter. Henvis til hematologisk poliklinikk. EQS 13970: behandles som pasienter uten kreft hvis det ikke er økt blødningsrisiko.</span></td></tr>
         <tr><td>Hjernetumor eller hjernemetastaser</td><td>MB anbefaler LMWH. AHA 2026: <strong>DOAK kan vurderes framfor LMWH</strong> for å redusere intrakraniell blødning (2b)</td><td><span class="kilde-tag">MB</span> <span class="kilde-tag">AHA 2026</span></td></tr>
         <tr><td>Antifosfolipidsyndrom</td><td>Warfarin ved trombotisk APS (1A). Ved bare ett positivt antistoff kan DOAK være et alternativ (2b). Rådfør hematolog</td><td><span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS</span></td></tr>
         <tr><td>Nyresykdom</td><td>CKD 2–3: DOAK framfor warfarin (1A). CKD 4–5: usikkert om apiksaban er bedre enn warfarin (2b). LMWH ved CrCl &lt;30: følg anti-Xa (2a)</td><td><span class="kilde-tag">AHA 2026</span></td></tr>
@@ -478,7 +480,7 @@
     <table>
       <thead><tr><th>Risikofaktor ved første LE</th><th>Residivrisiko</th><th>Varighet</th></tr></thead>
       <tbody>
-        <tr><td>Stor, forbigående (kirurgi &gt;30 min, traume, brudd, sengeleie &gt;3 dager)</td><td>&lt;3 % per år</td><td>Stopp etter 3 måneder (AHA: 3–6 mnd, 1)</td></tr>
+        <tr><td>Stor, forbigående (kirurgi &gt;30 min, traume, brudd, sengeleie &gt;3 dager)</td><td>&lt;3 % per år</td><td>Stopp etter 3 måneder (AHA: 3–6 mnd, 1) <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Førstegangs LE med påvisbar årsak: 3–6 måneder. Apiksaban 5 mg × 2 i totalt 6 måneder før eventuell overgang til 2,5 mg × 2.</span></td></tr>
         <tr><td>Liten, forbigående (kirurgi &lt;30 min, østrogen, graviditet, langreise &gt;6 t)</td><td>3–8 % per år</td><td>3 måneder eller lenger etter samvalg (2a)</td></tr>
         <tr><td>Ingen kjent risikofaktor</td><td>3–8 % per år</td><td>Forlenget behandling (1A)</td></tr>
         <tr><td>Vedvarende ikke-malign (IBD, autoimmun sykdom)</td><td>3–8 % per år</td><td>Forlenget behandling (1)</td></tr>
@@ -496,8 +498,8 @@
 
     <h3>Årsaksutredning</h3>
     <ul>
-      <li><strong>Kreft:</strong> anamnese, klinisk undersøkelse, blodprøver og aldersadekvat screening (1A). Ikke rutinemessig CT eller PET-CT (3, A). Avgrenset malignitetsutredning som i EQS for DVT (Hb, leukocytter med differensialtelling, trombocytter, ALAT, ALP, GT, kreatinin, kalsium, PSA, SR, CRP, urinstiks, rtg thorax, mammografi og gynekologisk undersøkelse). CT bare ved funn. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS-DVT</span></li>
-      <li><strong>Trombofili:</strong> når svaret endrer behandlingen. EQS-DVT: under 40 år uten klar årsak, uvanlig lokalisasjon eller mistanke om APS. AHA: under 55 år eller familiær forekomst (2b). Konferer med Avdeling for blodsykdommer. <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026</span></li>
+      <li><strong>Kreft:</strong> anamnese, klinisk undersøkelse, blodprøver og aldersadekvat screening (1A). Ikke rutinemessig CT eller PET-CT (3, A). Avgrenset malignitetsutredning som i EQS for DVT (Hb, leukocytter med differensialtelling, trombocytter, ALAT, ALP, GT, kreatinin, kalsium, PSA, SR, CRP, urinstiks, rtg thorax, mammografi og gynekologisk undersøkelse). CT bare ved funn. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS-DVT</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Utvidet utredning med CT thorax, abdomen og bekken og koloskopi ved mistanke om underliggende kreft.</span></li>
+      <li><strong>Trombofili:</strong> når svaret endrer behandlingen. EQS-DVT: under 40 år uten klar årsak, uvanlig lokalisasjon eller mistanke om APS. AHA: under 55 år eller familiær forekomst (2b). Konferer med Avdeling for blodsykdommer. <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Trombofiliscreening ved uvanlig lokalisasjon (sinusvene, portvene) eller svært omfattende trombose. JAK2 kan vurderes.</span></li>
     </ul>
 
     <h3>Utskrivning</h3>
@@ -511,14 +513,14 @@
     <h3>Oppfølgingsløp</h3>
     <div class="tidslinje">
       <div class="tl"><span class="tl-tid">Innen 1 uke</span><span>Telefon eller video: etterlevelse, bivirkninger, blødning og opplæring (1). <span class="kilde-tag forslag">Nytt i AHA 2026</span> (EQS-DVT: 1–2 uker. EQS-LE: fastlege etter 2–4 uker)</span></div>
-      <div class="tl"><span class="tl-tid">Innen 3 mnd</span><span>Klinisk kontroll: varighet av antikoagulasjon, behov for videre utredning og vedvarende symptomer (1). <span class="kilde-tag forslag">Nytt i AHA 2026</span>: Akuttpoliklinikken for B–C2, Lungepoliklinikken for C3–E og ved vedvarende symptomer</span></div>
+      <div class="tl"><span class="tl-tid">Innen 3 mnd</span><span>Klinisk kontroll: varighet av antikoagulasjon, behov for videre utredning og vedvarende symptomer (1). <span class="kilde-tag forslag">Nytt i AHA 2026</span>: Akuttpoliklinikken for B–C2, Lungepoliklinikken for C3–E og ved vedvarende symptomer <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Henvis alle til hematologisk poliklinikk innen 3–6 måneder for utredning og varighet av behandlingen. EQS 13970: fastlege etter 2–4 uker og 3 måneder.</span></span></div>
       <div class="tl"><span class="tl-tid">3–24 mnd</span><span>Spør om dyspné og funksjonsnedsettelse ved hver kontroll i minst 1 år (1). CTEPH oppstår hos 2–5 %, oftest innen 3–6 måneder</span></div>
       <div class="tl"><span class="tl-tid">Årlig</span><span>Ved forlenget behandling: blodprøver, nyre- og leverfunksjon, dose, og fortsatt nytte og risiko. Fastlegen har ansvaret</span></div>
     </div>
 
     <h3>Vedvarende symptomer etter 3 måneder (CTEPD)</h3>
     <ul>
-      <li>Utred for CTEPD ved dyspné eller funksjonsnedsettelse etter ≥3 måneder med antikoagulasjon (1).</li>
+      <li>Utred for CTEPD ved dyspné eller funksjonsnedsettelse etter ≥3 måneder med antikoagulasjon (1). <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Utredning med ekko, V/Q-skintigrafi, MR cor og CPET ved symptomer i mer enn 3 måneder.</span></li>
       <li>Ekko <em>og</em> perfusjonsskintigrafi (V/Q eller V/Q SPECT), ikke ekko alene (2a). CPET kan utelukke CTEPD (2a). Gangtest kan kvantifisere funksjonsnedsettelsen (2b).</li>
       <li>Fortsett antikoagulasjon til utredningen er ferdig (1).</li>
       <li>CTEPD med pulmonal hypertensjon: henvis til senter med kompetanse (1). Er CTEPD utelukket: lungerehabilitering (1).</li>
@@ -541,27 +543,28 @@
       <div class="ressurs"><a href="https://doi.org/10.1093/eurheartj/ehz405" target="_blank" rel="noopener">[ESC 2019] ESC Guidelines for Acute Pulmonary Embolism</a><span class="kilde">Konstantinides SV et al. Eur Heart J 2020;41:543–603</span></div>
     </div>
 
-    <h3>Hovedavvik mellom gjeldende EQS og AHA/ACC 2026</h3>
+    <h3>Hovedavvik mellom gjeldende EQS, Metodebok og AHA/ACC 2026</h3>
     <div class="tabell-wrap">
     <table>
-      <thead><tr><th>Tema</th><th>St. Olav i dag</th><th>AHA/ACC 2026</th></tr></thead>
+      <thead><tr><th>Tema</th><th>St. Olav i dag</th><th>Metodebok (OUS)</th><th>AHA/ACC 2026</th></tr></thead>
       <tbody>
-        <tr><td>Risikoklassifisering</td><td>ESC 2019 (lav / intermediær-lav / intermediær-høy / høy)</td><td>Kategori A–E med undergrupper og R-modifikator. Ny kategori D</td></tr>
-        <tr><td>PERT</td><td>Ingen formell PERT</td><td>Klasse 1 i C–E</td></tr>
-        <tr><td>Kateterbehandling</td><td>Bare ved sjokk (sBT &lt;90) og kontraindisert eller mislykket trombolyse</td><td>Likestilt førstelinje ved E1 (2a). Kan vurderes ved D1–D2 (2b)</td></tr>
-        <tr><td>Parenteral antikoagulasjon</td><td>UFH ved høy og intermediær-høy risiko</td><td>LMWH framfor UFH i C1–E1 (1)</td></tr>
-        <tr><td>Oral antikoagulasjon</td><td>Warfarin beskrevet som standard i EQS-LE</td><td>DOAK framfor warfarin (1), DOAK direkte i A–B (1)</td></tr>
-        <tr><td>D-dimer</td><td>Fast grense</td><td>Aldersjustert grense eller YEARS (2a)</td></tr>
-        <tr><td>CT-svar</td><td>Ingen fast mal</td><td>RV/LV-ratio som tall (1)</td></tr>
-        <tr><td>Laktat</td><td>Ikke eksplisitt</td><td>Klasse 1 i C–E</td></tr>
-        <tr><td>Poliklinisk behandling</td><td>Tidlig utskrivning fra dag 2</td><td>A–B direkte fra akuttmottak (2a)</td></tr>
-        <tr><td>Oppfølging</td><td>Fastlege etter 2–4 uker og 3 mnd</td><td>Kontakt innen 1 uke (1), kontroll innen 3 mnd (1), CTEPD-screening i ≥1 år (1)</td></tr>
+        <tr><td>Risikoklassifisering</td><td>ESC 2019 (lav / intermediær-lav / intermediær-høy / høy)</td><td>ESC 2019, men normotensivt sjokk og trombe i høyre hjerte regnes som høy risiko</td><td>Kategori A–E med undergrupper og R-modifikator. Ny kategori D</td></tr>
+        <tr><td>PERT</td><td>Ingen formell PERT</td><td>Bakvakt akuttmedisin, kardiolog og intervensjonsradiolog, uten formell PERT</td><td>Klasse 1 i C–E</td></tr>
+        <tr><td>Kateterbehandling</td><td>Bare ved sjokk (sBT &lt;90) og kontraindisert eller mislykket trombolyse</td><td>Høy risiko og normotensivt sjokk ved kontraindisert eller mislykket trombolyse. Kan vurderes ved intermediær-høy risiko</td><td>Likestilt førstelinje ved E1 (2a). Kan vurderes ved D1–D2 (2b)</td></tr>
+        <tr><td>Parenteral antikoagulasjon</td><td>UFH ved høy og intermediær-høy risiko</td><td>Dalteparin 100–120 E/kg × 2. UFH når reperfusjon kan bli aktuelt</td><td>LMWH framfor UFH i C1–E1 (1)</td></tr>
+        <tr><td>Oral antikoagulasjon</td><td>Warfarin beskrevet som standard i EQS-LE</td><td>DOAK. DOAK direkte bare individuelt ved lav risiko</td><td>DOAK framfor warfarin (1), DOAK direkte i A–B (1)</td></tr>
+        <tr><td>D-dimer</td><td>Fast grense</td><td>Fast grense</td><td>Aldersjustert grense eller YEARS (2a)</td></tr>
+        <tr><td>CT-svar</td><td>Ingen fast mal</td><td>Ikke omtalt</td><td>RV/LV-ratio som tall (1)</td></tr>
+        <tr><td>Laktat</td><td>Ikke eksplisitt</td><td>Ved mistanke om normotensivt sjokk</td><td>Klasse 1 i C–E</td></tr>
+        <tr><td>Poliklinisk behandling</td><td>Tidlig utskrivning fra dag 2</td><td>Ikke omtalt</td><td>A–B direkte fra akuttmottak (2a)</td></tr>
+        <tr><td>Oppfølging</td><td>Fastlege etter 2–4 uker og 3 mnd</td><td>Hematologisk poliklinikk innen 3–6 mnd</td><td>Kontakt innen 1 uke (1), kontroll innen 3 mnd (1), CTEPD-screening i ≥1 år (1)</td></tr>
       </tbody>
     </table>
     </div>
 
     <h3>Endringslogg</h3>
     <table class="liten">
+      <tr><td>21.12.2026</td><td>Avvik mot Metodebok (OUS) merket i grønne bokser og i avvikstabellen.</td></tr>
       <tr><td>21.12.2026</td><td>Første versjon. Laget av Claude for Håkon Olav Leira på grunnlag av EQS 13970, 50719 og 37226, Metodebok v3.2 og AHA/ACC 2026.</td></tr>
     </table>
   </section>
