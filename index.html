@@ -35,6 +35,9 @@
   /* faner */
   .faner { display:flex; flex-wrap:wrap; gap:.35rem; margin:1.2rem 0 .5rem; position:sticky; top:0; background:#f8fafc; padding:.5rem 0; z-index:5; border-bottom:1px solid var(--kant); }
   .faner button { font:inherit; font-size:.85rem; border:1px solid var(--kant); background:#fff; color:var(--blå); border-radius:999px; padding:.35rem .85rem; cursor:pointer; }
+  .faner a.fanelenke { font-size:.85rem; border:1px solid #f9a8d4; background:#fdf2f8; color:#9d174d; border-radius:999px; padding:.35rem .85rem; text-decoration:none; }
+  .faner a.fanelenke[href^="kreft"] { border-color:#cbd5e1; background:#f1f5f9; color:var(--blå); }
+  .fs-kalk { max-width:820px; margin:.4rem auto .6rem; }
   .faner button[aria-selected="true"] { background:var(--mellomblå); border-color:var(--mellomblå); color:#fff; font-weight:600; }
   /* tabeller */
   .tabell-wrap { overflow-x:auto; margin:.5rem 0; }
@@ -165,7 +168,7 @@
 .gn .sub{font-size:13px;padding:9px 11px}
 .gn a[aria-current="page"].sub{color:#fff;background:#1a3a5c;border-bottom-color:#7fb6dd;border-radius:4px 4px 0 0}
 @media print{.gn{display:none}}
-</style><ul><li><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a></li><li><a href="https://holeira.github.io/Lungekreft/">Lungekreft</a></li><li><a href="https://holeira.github.io/Lungeinfeksjoner/">Lungeinfeksjoner</a></li><li><a href="https://holeira.github.io/ILD/">ILD</a></li><li><a href="https://holeira.github.io/Lungeemboli/" aria-current="page">Lungeemboli</a></li><li class="sep" aria-hidden="true">›</li><li><a href="https://holeira.github.io/Lungeemboli/aha2026/" class="sub">AHA/ACC 2026 oppsummert</a></li><li><a href="https://holeira.github.io/Lungeemboli/metodebok/" class="sub">EQS mot Metodebok</a></li><li><a href="https://holeira.github.io/Lungeemboli/kategori/" class="sub">Kategori A–E</a></li><li><a href="https://holeira.github.io/Lungeemboli/gravid/" class="sub">Gravide og amming</a></li></ul></nav>
+</style><ul><li><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a></li><li><a href="https://holeira.github.io/Lungekreft/">Lungekreft</a></li><li><a href="https://holeira.github.io/Lungeinfeksjoner/">Lungeinfeksjoner</a></li><li><a href="https://holeira.github.io/ILD/">ILD</a></li><li><a href="https://holeira.github.io/Lungeemboli/" aria-current="page">Lungeemboli</a></li><li class="sep" aria-hidden="true">›</li><li><a href="https://holeira.github.io/Lungeemboli/aha2026/" class="sub">AHA/ACC 2026 oppsummert</a></li><li><a href="https://holeira.github.io/Lungeemboli/metodebok/" class="sub">EQS mot Metodebok</a></li><li><a href="https://holeira.github.io/Lungeemboli/kategori/" class="sub">Kategori A–E</a></li><li><a href="https://holeira.github.io/Lungeemboli/gravid/" class="sub">Gravide og amming</a></li><li><a href="https://holeira.github.io/Lungeemboli/kreftscreening/" class="sub">Malignitetsscreening</a></li></ul></nav>
 
 <header>
   <h1>Akutt lungeemboli</h1>
@@ -192,7 +195,6 @@
     <a class="kb kb-intern" href="aha2026/">AHA/ACC 2026 oppsummert →</a>
     <a class="kb kb-intern" href="metodebok/">EQS mot Metodebok →</a>
     <a class="kb kb-intern" href="kategori/">Kategori A–E →</a>
-    <a class="kb kb-intern" href="gravid/">Gravide og amming →</a>
   </div>
 
   <nav class="faner" role="tablist" aria-label="Kapitler">
@@ -202,8 +204,10 @@
     <button role="tab" data-fane="kategori">Kategori A–E</button>
     <button role="tab" data-fane="behandling">Antikoagulasjon</button>
     <button role="tab" data-fane="avansert">Avansert behandling og PERT</button>
+    <a class="fanelenke" href="gravid/">Gravide og amming ↗</a>
     <button role="tab" data-fane="spesielle">Spesielle grupper</button>
     <button role="tab" data-fane="oppfolging">Varighet og oppfølging</button>
+    <a class="fanelenke" href="kreftscreening/">Malignitetsscreening ↗</a>
     <button role="tab" data-fane="kilder">Kilder og avvik</button>
   </nav>
 
@@ -285,8 +289,8 @@
           <span>V/Q SPECT hvis CT ikke kan gjøres. RV/LV-ratio som tall i svaret <span class="nyaha">Nytt AHA</span></span>
         </a>
         <div class="fs-pil">↓</div>
-        <a class="fs-boks" href="#kategori" data-gaa="kategori">
-          <strong>LE påvist: klassifiser etter AHA-klasser A–E</strong>
+        <a class="fs-boks" href="#kat-kalk" onclick="event.preventDefault();document.getElementById('kat-kalk').scrollIntoView({behavior:'smooth'})">
+          <strong>LE påvist: klassifiser etter AHA-klasser A–E ↓ kalkulator</strong>
           <span>sPESI · RV (ekko/CT) · troponin/proBNP · laktat <span class="nyaha">Nytt AHA</span></span>
         </a>
       </div>
@@ -316,6 +320,50 @@
       </div>
     </div>
 
+    <div class="fs-pil">↓</div>
+    <div class="kalk fs-kalk" id="kat-kalk">
+      <h3>Kalkulator: kategori og tiltak</h3>
+      <p class="fotnote" style="margin-top:-.3rem">Fyll inn når LE er påvist. Resultatet viser kategori, ESC-risiko og anbefalte tiltak, med lenke til siden for kategorien.</p>
+
+      <fieldset><legend>1 · Presentasjon</legend>
+        <label><input type="radio" name="presentasjon" value="tilfeldig"> Tilfeldig funn, asymptomatisk</label>
+        <label><input type="radio" name="presentasjon" value="symptom" checked> Symptomatisk</label>
+      </fieldset>
+
+      <fieldset><legend>2 · sPESI (1 poeng per punkt)</legend>
+        <label><input type="checkbox" class="spesi"> Alder &gt;80 år</label>
+        <label><input type="checkbox" class="spesi"> Kreft</label>
+        <label><input type="checkbox" class="spesi"> Kronisk hjerte- eller lungesykdom</label>
+        <label><input type="checkbox" class="spesi"> Puls ≥110</label>
+        <label><input type="checkbox" class="spesi"> Systolisk BT &lt;100 mmHg</label>
+        <label><input type="checkbox" class="spesi"> SpO₂ &lt;90 %</label>
+      </fieldset>
+
+      <fieldset><legend>3 · Utbredelse, RV og biomarkører</legend>
+        <label><input type="checkbox" id="k-subseg"> Bare subsegmentale embolier</label>
+        <label><input type="checkbox" id="k-rv"> Unormal RV på ekko eller CT (RV/LV &gt;1,0 o.l.)</label>
+        <label><input type="checkbox" id="k-bio"> Forhøyet troponin eller proBNP</label>
+        <label><input type="checkbox" id="k-cit"> Trombe i høyre atrium/ventrikkel (clot-in-transit)</label>
+      </fieldset>
+
+      <fieldset><legend>4 · Hemodynamikk</legend>
+        <label><input type="radio" name="hemo" value="0" checked> Stabil</label>
+        <label><input type="radio" name="hemo" value="d1"> Forbigående hypotensjon (sBT &lt;90 eller fall &gt;40 mmHg i &lt;15 min, eller responderer på væske)</label>
+        <label><input type="radio" name="hemo" value="d2"> Normotensivt sjokk: laktat &gt;2, akutt nyreskade, diurese &lt;0,5 mL/kg/t, endret mental status, MAP &lt;60 eller CI &lt;2,2</label>
+        <label><input type="radio" name="hemo" value="e1"> Vedvarende eller tilbakevendende hypotensjon med kardiogent sjokk</label>
+        <label><input type="radio" name="hemo" value="e2"> Refraktært sjokk eller hjertestans</label>
+      </fieldset>
+
+      <fieldset><legend>5 · Respirasjon</legend>
+        <label><input type="radio" name="resp" value="0" checked> Ingen O₂-behov</label>
+        <label><input type="radio" name="resp" value="1"> SpO₂ &lt;90 %, RF ≥30 eller trenger O₂</label>
+        <label><input type="radio" name="resp" value="2"> &gt;6 L/min på nesekateter eller maske med reservoar</label>
+        <label><input type="radio" name="resp" value="3"> NIV eller respirator</label>
+      </fieldset>
+
+      <div class="resultat stor" id="kat-res" aria-live="polite"></div>
+      <p class="fotnote">Forenklet etter figur 2 i AHA/ACC 2026. sPESI brukes her som alvorlighetsskår. PESI &gt;85, Bova &gt;4 og Hestia ≥1 gir også forhøyet skår. Den respiratoriske modifikatoren R er definert for kategori C–E. Klinisk skjønn går foran.</p>
+    </div>
     <div class="fs-pil">↓</div>
     <h3 style="text-align:center;margin:.2rem 0 .6rem">AHA/ACC-kategori og behandling</h3>
     <div class="fs-kat">
@@ -470,48 +518,7 @@
       <div class="kat k-e"><h3><a href="kategori/e/" style="color:inherit">E · Kardiopulmonal svikt →</a></h3><p>E1 vedvarende hypotensjon, kardiogent sjokk<br>E2 refraktært sjokk eller hjertestans</p></div>
     </div>
 
-    <div class="kalk" id="kat-kalk">
-      <h3>Kalkulator: kategori og tiltak</h3>
-
-      <fieldset><legend>1 · Presentasjon</legend>
-        <label><input type="radio" name="presentasjon" value="tilfeldig"> Tilfeldig funn, asymptomatisk</label>
-        <label><input type="radio" name="presentasjon" value="symptom" checked> Symptomatisk</label>
-      </fieldset>
-
-      <fieldset><legend>2 · sPESI (1 poeng per punkt)</legend>
-        <label><input type="checkbox" class="spesi"> Alder &gt;80 år</label>
-        <label><input type="checkbox" class="spesi"> Kreft</label>
-        <label><input type="checkbox" class="spesi"> Kronisk hjerte- eller lungesykdom</label>
-        <label><input type="checkbox" class="spesi"> Puls ≥110</label>
-        <label><input type="checkbox" class="spesi"> Systolisk BT &lt;100 mmHg</label>
-        <label><input type="checkbox" class="spesi"> SpO₂ &lt;90 %</label>
-      </fieldset>
-
-      <fieldset><legend>3 · Utbredelse, RV og biomarkører</legend>
-        <label><input type="checkbox" id="k-subseg"> Bare subsegmentale embolier</label>
-        <label><input type="checkbox" id="k-rv"> Unormal RV på ekko eller CT (RV/LV &gt;1,0 o.l.)</label>
-        <label><input type="checkbox" id="k-bio"> Forhøyet troponin eller proBNP</label>
-        <label><input type="checkbox" id="k-cit"> Trombe i høyre atrium/ventrikkel (clot-in-transit)</label>
-      </fieldset>
-
-      <fieldset><legend>4 · Hemodynamikk</legend>
-        <label><input type="radio" name="hemo" value="0" checked> Stabil</label>
-        <label><input type="radio" name="hemo" value="d1"> Forbigående hypotensjon (sBT &lt;90 eller fall &gt;40 mmHg i &lt;15 min, eller responderer på væske)</label>
-        <label><input type="radio" name="hemo" value="d2"> Normotensivt sjokk: laktat &gt;2, akutt nyreskade, diurese &lt;0,5 mL/kg/t, endret mental status, MAP &lt;60 eller CI &lt;2,2</label>
-        <label><input type="radio" name="hemo" value="e1"> Vedvarende eller tilbakevendende hypotensjon med kardiogent sjokk</label>
-        <label><input type="radio" name="hemo" value="e2"> Refraktært sjokk eller hjertestans</label>
-      </fieldset>
-
-      <fieldset><legend>5 · Respirasjon</legend>
-        <label><input type="radio" name="resp" value="0" checked> Ingen O₂-behov</label>
-        <label><input type="radio" name="resp" value="1"> SpO₂ &lt;90 %, RF ≥30 eller trenger O₂</label>
-        <label><input type="radio" name="resp" value="2"> &gt;6 L/min på nesekateter eller maske med reservoar</label>
-        <label><input type="radio" name="resp" value="3"> NIV eller respirator</label>
-      </fieldset>
-
-      <div class="resultat stor" id="kat-res" aria-live="polite"></div>
-      <p class="fotnote">Forenklet etter figur 2 i AHA/ACC 2026. sPESI brukes her som alvorlighetsskår. PESI &gt;85, Bova &gt;4 og Hestia ≥1 gir også forhøyet skår. Den respiratoriske modifikatoren R er definert for kategori C–E. Klinisk skjønn går foran.</p>
-    </div>
+    <div class="info">Kalkulatoren for kategori og tiltak ligger i <a href="#flytskjema" data-gaa="flytskjema" onclick="setTimeout(function(){document.getElementById('kat-kalk').scrollIntoView()},50)">flytskjemaet</a>, rett etter «LE påvist».</div>
 
     <h3>Målinger AHA anbefaler for risikovurdering</h3>
     <ul>
@@ -711,7 +718,7 @@
 
     <h3>Årsaksutredning</h3>
     <ul>
-      <li><strong>Kreft:</strong> anamnese, klinisk undersøkelse, blodprøver og aldersadekvat screening (1A). Ikke rutinemessig CT eller PET-CT (3, A). Avgrenset malignitetsutredning som i EQS for DVT (Hb, leukocytter med differensialtelling, trombocytter, ALAT, ALP, GT, kreatinin, kalsium, PSA, SR, CRP, urinstiks, rtg thorax, mammografi og gynekologisk undersøkelse). CT bare ved funn. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS-DVT</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Utvidet utredning med CT thorax, abdomen og bekken og koloskopi ved mistanke om underliggende kreft.</span></li>
+      <li><strong>Kreft</strong> (<a href="kreftscreening/">egen side</a>): anamnese, klinisk undersøkelse, blodprøver og aldersadekvat screening (1A). Ikke rutinemessig CT eller PET-CT (3, A). Avgrenset malignitetsutredning som i EQS for DVT (Hb, leukocytter med differensialtelling, trombocytter, ALAT, ALP, GT, kreatinin, kalsium, PSA, SR, CRP, urinstiks, rtg thorax, mammografi og gynekologisk undersøkelse). CT bare ved funn. <span class="kilde-tag">AHA 2026</span> <span class="kilde-tag">EQS-DVT</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Utvidet utredning med CT thorax, abdomen og bekken og koloskopi ved mistanke om underliggende kreft.</span></li>
       <li><strong>Trombofili:</strong> når svaret endrer behandlingen. EQS-DVT: under 40 år uten klar årsak, uvanlig lokalisasjon eller mistanke om APS. AHA: under 55 år eller familiær forekomst (2b). Konferer med Avdeling for blodsykdommer. <span class="kilde-tag">EQS-DVT</span> <span class="kilde-tag">AHA 2026</span> <span class="mb-avvik"><span class="kilde-tag mb">Ulikt i Metodebok</span> Trombofiliscreening ved uvanlig lokalisasjon (sinusvene, portvene) eller svært omfattende trombose. JAK2 kan vurderes.</span></li>
     </ul>
 
@@ -779,6 +786,7 @@
 
     <h3>Endringslogg</h3>
     <table class="liten">
+      <tr><td>21.12.2026</td><td>Kalkulatoren er flyttet inn i flytskjemaet. Behandlingstabell på sidene for A–E. Ny side om malignitetsscreening. Gravide og amming er flyttet til fanene.</td></tr>
       <tr><td>21.12.2026</td><td>Nye undersider: egen side for hver kategori A–E og en side om gravide og ammende. Fanemenyen er flyttet over flytskjemaet.</td></tr>
       <tr><td>21.12.2026</td><td>Ny forside med flytskjema etter AHA-kategoriene, Wells-skjema og D-dimer-kalkulator. Kildelinje øverst.</td></tr>
       <tr><td>21.12.2026</td><td>Rettet etter utvidet EQS 13970: DOAK er førstevalg, aldersjustert D-dimer er nevnt, YEARS bevisst ikke innført.</td></tr>
