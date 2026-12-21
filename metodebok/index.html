@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Lungeemboli: EQS mot Metodebok — Lungemedisinsk avdeling, St. Olavs hospital</title>
+<meta name="claude:search" content="Sammenligning av lokal prosedyre for lungeemboli og Metodebok i indremedisin, tema for tema i tabeller: utredning, risikovurdering, antikoagulasjon, reperfusjon, spesielle grupper og oppfølging.">
+<style>
+  :root { --blå:#1a3a5c; --mellomblå:#2563a8; --lyseblå:#dbeafe; --grønn:#166534; --lysgrønn:#dcfce7; --grønnbg:#dcfce7;
+    --rød:#991b1b; --lysrød:#fee2e2; --gul:#92400e; --lysgul:#fef3c7; --grå:#374151; --kant:#e5e7eb;
+    --ka:#e8f08a; --kb:#f8d34f; --kc:#f6a35b; --kd:#ef6f5e; --ke:#e2416f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; color:var(--grå); background:#f8fafc; line-height:1.6; }
+  header { background:var(--blå); color:#fff; padding:2.2rem 1.5rem 1.8rem; text-align:center; }
+  header h1 { font-size:2rem; font-weight:700; margin-bottom:.4rem; }
+  header .sub { font-size:1rem; opacity:.88; max-width:680px; margin:0 auto; }
+  .badges { margin-top:1rem; display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; }
+  .badge { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:999px; font-size:.78rem; padding:.2rem .75rem; }
+  .ki-varsel { color:#b42318; background:#fef3f2; border-left:4px solid #d92d20; border-radius:4px; padding:6px 10px; margin:6px auto 10px; font-size:14px; font-weight:600; max-width:680px; text-align:left; }
+  .container { max-width:980px; margin:0 auto; padding:1.5rem 1rem 4rem; }
+  h2.seksjonstit { font-size:1.25rem; color:var(--blå); font-weight:700; border-bottom:2px solid var(--mellomblå); padding-bottom:.4rem; margin:1rem 0 1rem; }
+  h3 { color:var(--blå); font-size:1.02rem; margin:1.3rem 0 .5rem; }
+  p, li { font-size:.93rem; }
+  ul, ol { padding-left:1.3rem; margin:.4rem 0 .8rem; }
+  li { margin:.3rem 0; }
+  a { color:var(--mellomblå); }
+  .info { background:var(--lyseblå); border-left:4px solid var(--mellomblå); border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .obs { background:var(--lysgul); border-left:4px solid #d97706; border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .fotnote { font-size:.8rem; color:#64748b; margin:.3rem 0 .8rem; }
+  .kilde-tag { display:inline-block; background:#eef2f7; color:#475569; border-radius:4px; font-size:.7rem; font-weight:600; padding:0 .4rem; margin-left:.15rem; white-space:nowrap; vertical-align:1px; }
+  .kilde-tag.mb { background:#ccfbf1; color:#0f766e; }
+  .mb-avvik { display:block; margin-top:.3rem; padding:.25rem .5rem; border-left:3px solid #14b8a6; background:#f0fdfa; font-size:.84rem; border-radius:3px; }
+  .kilde-tag.forslag { background:#ede9fe; color:#5b21b6; }
+  /* faner */
+  .faner { display:flex; flex-wrap:wrap; gap:.35rem; margin:1.2rem 0 .5rem; position:sticky; top:0; background:#f8fafc; padding:.5rem 0; z-index:5; border-bottom:1px solid var(--kant); }
+  .faner button { font:inherit; font-size:.85rem; border:1px solid var(--kant); background:#fff; color:var(--blå); border-radius:999px; padding:.35rem .85rem; cursor:pointer; }
+  .faner button[aria-selected="true"] { background:var(--mellomblå); border-color:var(--mellomblå); color:#fff; font-weight:600; }
+  /* tabeller */
+  .tabell-wrap { overflow-x:auto; margin:.5rem 0; }
+  table { border-collapse:collapse; width:100%; background:#fff; font-size:.86rem; }
+  th, td { border:1px solid var(--kant); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+  th { background:var(--blå); color:#fff; font-weight:600; }
+  table.liten { font-size:.84rem; }
+  table.liten td:last-child { text-align:right; width:3rem; }
+  .kat-tabell tr.k-a td:first-child { border-left:6px solid var(--ka); }
+  .kat-tabell tr.k-b td:first-child { border-left:6px solid var(--kb); }
+  .kat-tabell tr.k-c td:first-child { border-left:6px solid var(--kc); }
+  .kat-tabell tr.k-d td:first-child { border-left:6px solid var(--kd); }
+  .kat-tabell tr.k-e td:first-child { border-left:6px solid var(--ke); }
+  .matrise td { text-align:center; font-size:.8rem; }
+  .matrise td:first-child { text-align:left; font-weight:600; }
+  .m-2a { background:#fde68a; } .m-2b { background:#fed7aa; } .m-ingen { background:#fecdd3; } .m-skade { background:#b91c1c; color:#fff; }
+  /* flyt */
+  ol.flyt { list-style:none; padding:0; counter-reset:f; }
+  ol.flyt li { counter-increment:f; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.65rem .9rem .65rem 2.8rem; position:relative; margin:.45rem 0; }
+  ol.flyt li::before { content:counter(f); position:absolute; left:.8rem; top:.6rem; background:var(--mellomblå); color:#fff; width:1.5rem; height:1.5rem; border-radius:50%; text-align:center; font-weight:700; font-size:.85rem; line-height:1.5rem; }
+  ol.flyt li:first-child::before { background:#b91c1c; }
+  /* kort */
+  .to-kol { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; }
+  .kort { background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.8rem 1rem; }
+  .kort h3 { margin-top:0; }
+  ul.tett li { margin:.1rem 0; font-size:.86rem; }
+  .kat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:.6rem; margin:.8rem 0; }
+  .kat { border-radius:8px; padding:.7rem .8rem; color:#1f2937; }
+  .kat h3 { margin:0 0 .3rem; font-size:.92rem; color:#111827; }
+  .kat p { font-size:.82rem; }
+  .k-a.kat { background:var(--ka); } .k-b.kat { background:var(--kb); } .k-c.kat { background:var(--kc); } .k-d.kat { background:var(--kd); color:#fff; } .k-e.kat { background:var(--ke); color:#fff; }
+  .k-d.kat h3, .k-e.kat h3 { color:#fff; }
+  /* kalkulator */
+  .kalk { background:#fff; border:2px solid var(--mellomblå); border-radius:10px; padding:1rem 1.1rem; margin:1rem 0; }
+  .kalk h3 { margin-top:0; }
+  .kalk fieldset { border:1px solid var(--kant); border-radius:6px; padding:.5rem .8rem .6rem; margin:.6rem 0; }
+  .kalk legend { font-weight:700; color:var(--blå); font-size:.88rem; padding:0 .3rem; }
+  .kalk label { display:block; font-size:.88rem; margin:.25rem 0; cursor:pointer; }
+  .kalk input[type=number] { font:inherit; width:7rem; padding:.25rem .4rem; border:1px solid #cbd5e1; border-radius:4px; margin-left:.3rem; }
+  .kalk-rad { display:flex; flex-wrap:wrap; gap:1rem; }
+  .kalk-rad label { display:inline-block; }
+  .resultat { background:var(--lyseblå); border-radius:6px; padding:.7rem .9rem; margin-top:.6rem; font-size:.92rem; }
+  .resultat.stor { font-size:.95rem; }
+  .resultat .katnavn { font-size:1.3rem; font-weight:800; display:inline-block; padding:.05rem .6rem; border-radius:6px; margin-right:.4rem; }
+  .resultat ul { margin:.4rem 0 0; }
+  /* tidslinje */
+  .tidslinje { border-left:3px solid var(--mellomblå); margin:.6rem 0 1rem .4rem; padding-left:1rem; }
+  .tl { position:relative; margin:.6rem 0; font-size:.9rem; display:flex; gap:.8rem; flex-wrap:wrap; }
+  .tl::before { content:""; position:absolute; left:-1.45rem; top:.4rem; width:.75rem; height:.75rem; border-radius:50%; background:var(--mellomblå); }
+  .tl-tid { font-weight:700; color:var(--blå); min-width:6.5rem; }
+  .tl span:last-child { flex:1; min-width:220px; }
+  .ressurs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:.7rem; }
+  .ressurs { background:#fff; border:1px solid var(--kant); border-radius:7px; padding:.7rem .9rem; font-size:.86rem; }
+  .ressurs a { font-weight:600; text-decoration:none; }
+  .ressurs .kilde { display:block; font-size:.78rem; color:#64748b; margin-top:.2rem; }
+  footer { background:var(--blå); color:rgba(255,255,255,.78); text-align:center; padding:1.4rem; font-size:.82rem; }
+  footer a { color:#fff; }
+  @media (max-width:600px) { header h1 { font-size:1.45rem; } .faner button { font-size:.78rem; padding:.3rem .6rem; } }
+  @media print { .faner { display:none; } .fane[hidden] { display:block !important; } }
+</style>
+</head>
+<body>
+<nav class="gn" aria-label="Fagressurser"><style>
+.gn{background:#0f2535;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;line-height:1}
+.gn ul{list-style:none;margin:0 auto;padding:0 12px;max-width:1180px;display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
+.gn li{margin:0;display:flex;align-items:stretch}
+.gn a{display:flex;align-items:center;padding:9px 13px;color:#9bb8cc;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.gn a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.gn a[aria-current="page"]{color:#fff;font-weight:700;border-bottom-color:#7fb6dd;background:rgba(255,255,255,.04)}
+.gn a[aria-current="section"]{color:#dce9f2;font-weight:600;border-bottom-color:#4a90c4}
+.gn .sep{display:flex;align-items:center;padding:0 2px;color:#2a4a60;font-size:18px;user-select:none}
+.gn .sub{font-size:13px;padding:9px 11px}
+.gn a[aria-current="page"].sub{color:#fff;background:#1a3a5c;border-bottom-color:#7fb6dd;border-radius:4px 4px 0 0}
+@media print{.gn{display:none}}
+</style><ul><li><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a></li><li><a href="https://holeira.github.io/Lungekreft/">Lungekreft</a></li><li><a href="https://holeira.github.io/Lungeinfeksjoner/">Lungeinfeksjoner</a></li><li><a href="https://holeira.github.io/ILD/">ILD</a></li><li><a href="https://holeira.github.io/Lungeemboli/" aria-current="section">Lungeemboli</a></li><li class="sep" aria-hidden="true">›</li><li><a href="https://holeira.github.io/Lungeemboli/aha2026/" class="sub">AHA/ACC 2026 oppsummert</a></li><li><a href="https://holeira.github.io/Lungeemboli/metodebok/" class="sub" aria-current="page">EQS mot Metodebok</a></li></ul></nav>
+<header>
+  <h1>Lungeemboli: St. Olav (EQS) sammenlignet med Metodebok (OUS)</h1>
+  <p class="ki-varsel" role="note">⚠ Laget med hjelp av KI. Vurder kvaliteten og påliteligheten til innholdet før du bruker det. Kontroller ved å sjekke kildene.</p>
+  <p class="sub">Hvor vår lokale prosedyre og Metodebok i indremedisin (OUS) er like, og hvor de skiller seg</p>
+  <div class="badges">
+    <span class="badge">EQS 13970 rev. 2.1 · EQS 50719 · EQS 37226</span>
+    <span class="badge">Metodebok v3.2 (12.12.2026)</span>
+    <span class="badge">Oppdatert des 2026</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="info"><strong>Kort fortalt.</strong> EQS 13970 bygger på ESC 2019 (gyldig fra juli 2025). Metodebok v3.2 bygger på både ESC 2019 og AHA/ACC 2026 i innledningen, men bruker fortsatt ESC-risikogruppene. Metodebok er mer konkret om akuttbehandling. Den gir dosering ved sirkulasjonssvikt, halv dose trombolyse og en egen algoritme for hjertestans, og den åpner for trombektomi ved normotensivt sjokk. EQS er mer detaljert om behandlingsvarighet, risikofaktorer, epikrise og pasientinformasjon. Ingen av dem har tatt i bruk AHA-kategoriene A–E.</div>
+
+  <h2 class="seksjonstit">De viktigste forskjellene</h2>
+  <ol class="flyt">
+    <li><strong>Normotensivt sjokk og trombe i høyre hjerte</strong> regnes som høy risiko i Metodebok. EQS omtaler ingen av delene.</li>
+    <li><strong>Trombektomi:</strong> Metodebok åpner for det ved normotensivt sjokk og ved intermediær-høy risiko som ikke bedres. EQS 50719 krever systolisk BT under 90 mmHg og kontraindisert eller mislykket trombolyse.</li>
+    <li><strong>Halv dose alteplase</strong> (10 + 40 mg) ved relative kontraindikasjoner eller høy alder står bare i Metodebok.</li>
+    <li><strong>Hjertestans ved LE:</strong> Metodebok har en egen algoritme (alteplase 0,6 mg/kg, ECMO-vurdering etter 15 min). EQS har ingen.</li>
+    <li><strong>Rtg thorax:</strong> EQS anbefaler rtg thorax før CT. Metodebok sier at CT skal rekvireres direkte.</li>
+    <li><strong>Oppfølging:</strong> Metodebok henviser alle til hematologisk poliklinikk innen 3–6 måneder. EQS legger oppfølgingen til fastlegen.</li>
+    <li><strong>Kreft:</strong> Metodebok anbefaler LMWH ved hjernemetastaser og kreft med høy blødningsrisiko. EQS behandler kreftpasienter som andre, med mindre blødningsrisikoen er økt.</li>
+  </ol>
+
+  <h2 class="seksjonstit">Utredning</h2>
+  <div class="tabell-wrap">
+  <table>
+    <thead><tr><th>Tema</th><th>St. Olav (EQS)</th><th>Metodebok (OUS)</th><th>Kommentar</th></tr></thead>
+    <tbody>
+      <tr><td>Kunnskapsgrunnlag</td><td>ESC 2019 (ESC/ERS)</td><td>ESC 2019 og AHA/ACC 2026</td><td>Metodebok er nyere (des 2026)</td></tr>
+      <tr><td>Pretestsannsynlighet</td><td>Wells</td><td>Wells eller forenklet Geneva (tabell gjengitt)</td><td>Geneva-tabellen i Metodebok kan leses som om puls ≥95 gir 1 poeng (skal være 2), og punktet om ømhet og ødem mangler</td></tr>
+      <tr><td>D-dimer</td><td>Ved lav/moderat sannsynlighet. Vurder å ikke ta CT ved sannsynlig infeksjon</td><td>NPV &gt;98 %. Fast algoritme</td><td>Aldersjustering er ikke omtalt i noen av dem. Se <a href="../#diagnostikk">D-dimer</a></td></tr>
+      <tr><td>Rtg thorax</td><td>Tas alltid før CT</td><td>Bare differensialdiagnostisk. CT rekvireres direkte</td><td>Ulik praksis</td></tr>
+      <tr><td>UL beinvener (CUS)</td><td>Kan være førstevalg. Henviser til EQS for DVT</td><td>Ikke omtalt</td><td></td></tr>
+      <tr><td>V/Q SPECT</td><td>Alternativ ved kontrastallergi, nyresvikt, unge kvinner og gravide</td><td>Ikke omtalt</td><td></td></tr>
+      <tr><td>Ekko</td><td>RV-vurdering ved risikovurdering</td><td>Ved sirkulatorisk påvirkning, forhøyede markører og sentral LE</td><td>Metodebok er mer konkret</td></tr>
+      <tr><td>Graviditet</td><td>CUS ved DVT-symptomer, ellers CT eller V/Q SPECT</td><td>CT på klinisk mistanke</td><td>Ulik førstevalgsundersøkelse</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 class="seksjonstit">Risikovurdering og logistikk</h2>
+  <div class="tabell-wrap">
+  <table>
+    <thead><tr><th>Tema</th><th>St. Olav (EQS)</th><th>Metodebok (OUS)</th><th>Kommentar</th></tr></thead>
+    <tbody>
+      <tr><td>Risikogrupper</td><td>ESC: lav, intermediær-lav, intermediær-høy, høy. PESI/sPESI, RV, troponin/proBNP</td><td>Samme ESC-tabell</td><td>Like</td></tr>
+      <tr><td>Normotensivt sjokk</td><td>Ikke omtalt</td><td>Vurderes (laktat, kapillærfylning, diurese)</td><td>Tilsvarer AHA D2</td></tr>
+      <tr><td>Trombe i høyre hjerte eller PFO</td><td>Ikke omtalt</td><td>Regnes som høy risiko</td><td>AHA: avansert behandling ved C3–E2 (2a)</td></tr>
+      <tr><td>Logistikk</td><td>Flytskjema: høy risiko og intermediær-høy til HMI, øvrige til Lungemedisinsk avdeling. Tidlig utskrivning ved lav risiko</td><td>Bakvakt akuttmedisin og/eller kardiologisk bakvakt. Overvåkning (HIO/MI) ved trombektomi</td><td>Lokale forhold. Ingen formell PERT noen av stedene</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 class="seksjonstit">Akuttbehandling og antikoagulasjon</h2>
+  <div class="tabell-wrap">
+  <table>
+    <thead><tr><th>Tema</th><th>St. Olav (EQS)</th><th>Metodebok (OUS)</th><th>Kommentar</th></tr></thead>
+    <tbody>
+      <tr><td>Oksygen og smerte</td><td>O₂ 5–10 L/min (1–2 L/min ved alvorlig KOLS). Morfin 5–10 mg i.v. ved sterke smerter</td><td>O₂ ved behov. Advarsel om at NIV og respirator kan gi hypotensjon</td><td>Bare EQS omtaler smertebehandling</td></tr>
+      <tr><td>Sirkulasjonsstøtte</td><td>Generelt: optimalisere volum og trykk, vurdere pressor og ECMO</td><td>Maks 0,5 L krystalloid første 30 min. Noradrenalin først, eventuelt dobutamin. Vasopressin kan vurderes. ECMO ved alvorlig svikt</td><td>Metodebok er mer konkret</td></tr>
+      <tr><td>Start under utredning</td><td>LMWH ved moderat/sterk mistanke</td><td>LMWH ved moderat/høy mistanke. Vent ved liten mistanke</td><td>Like</td></tr>
+      <tr><td>Parenteral antikoagulasjon</td><td>Flytskjema: UFH ved høy og intermediær-høy risiko, LMWH ved lav og intermediær-lav. Enoksaparin 1,5 mg/kg × 1 eller 1 mg/kg × 2, dalteparin 100 E/kg × 2</td><td>Dalteparin 100–120 E/kg × 2. UFH ved alvorlig nyresvikt, overvekt, høy blødningsrisiko eller mulig reperfusjon. UFH-bolus 5000–7500 E ved ustabil pasient</td><td>Ulik dalteparindose og ulike UFH-kriterier</td></tr>
+      <tr><td>DOAK</td><td>Alle fire listet med dosering</td><td>Overgang fra LMWH. DOAK direkte bare individuelt ved perifer LE og lav risiko</td><td>Metodebok er mer forsiktig med DOAK direkte</td></tr>
+      <tr><td>Edoksaban</td><td>Etter 5 døgn LMWH</td><td>Etter 6 døgn LMWH</td><td>Preparatomtalen: minst 5 døgn</td></tr>
+      <tr><td>Warfarin</td><td>Oppstart beskrevet i detalj</td><td>Bare ved antifosfolipidsyndrom</td><td>EQS gir warfarin større plass</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 class="seksjonstit">Reperfusjon</h2>
+  <div class="tabell-wrap">
+  <table>
+    <thead><tr><th>Tema</th><th>St. Olav (EQS)</th><th>Metodebok (OUS)</th><th>Kommentar</th></tr></thead>
+    <tbody>
+      <tr><td>Systemisk trombolyse, indikasjon</td><td>Høy risiko (IB). Intermediær risiko med forverring (IIaC)</td><td>Høy risiko og normotensivt sjokk, etter vurdering med erfaren bakvakt</td><td></td></tr>
+      <tr><td>Alteplase-dose</td><td>10 mg + 90 mg over 2 t</td><td>10 mg + 90 mg over 2 t. Maks 1,5 mg/kg under 65 kg. Halv dose (10 + 40 mg) ved relative kontraindikasjoner eller høy alder</td><td>Halv dose står bare i Metodebok</td></tr>
+      <tr><td>Kontraindikasjoner</td><td>Absolutte: hjerneslag eller blødning, iskemisk slag siste 6 mnd, CNS-neoplasme, traume eller kirurgi siste 3 uker, aktiv blødning. Relative: alder &gt;75 år, TIA, antikoagulasjon, graviditet, HLR &gt;10 min, BT ≥180/110, GI-blødning</td><td>Absolutte: iskemisk slag siste 3–6 mnd, tidligere hjerneblødning, CNS-neoplasme, traume eller kirurgi siste 3 uker, blødning. Relative: TIA, antikoagulasjon, graviditet og første uke etter fødsel, traumatisk HLR, sBT &gt;180, leversykdom, endokarditt, ulcus</td><td>Små forskjeller. Bare EQS har alder &gt;75 år som relativ kontraindikasjon</td></tr>
+      <tr><td>Blødning under trombolyse</td><td>Ikke omtalt</td><td>Stopp infusjonen. Traneksamsyre, plasma, protamin</td><td></td></tr>
+      <tr><td>Kateterbehandling, indikasjon</td><td>EQS 50719: sjokk med sBT &lt;90 og kontraindisert eller mislykket trombolyse. Tverrfaglig vurdering</td><td>Høy risiko og normotensivt sjokk med kontraindisert eller mislykket trombolyse. Kan vurderes ved intermediær-høy risiko uten effekt av antikoagulasjon, planlagt på dagtid</td><td>Metodebok har bredere indikasjon</td></tr>
+      <tr><td>Kateterstyrt trombolyse</td><td>Ikke godt dokumentert, bør unngås</td><td>Ikke omtalt</td><td></td></tr>
+      <tr><td>Kirurgisk embolektomi</td><td>Når trombolyse og kateterbehandling har feilet</td><td>Ikke omtalt</td><td></td></tr>
+      <tr><td>Hjertestans</td><td>Ikke omtalt</td><td>Algoritme: alteplase 0,6 mg/kg (maks 50 mg), heparin 80 E/kg, ECMO-vurdering etter 15 min, AHLR 60–90 min</td><td>Mangler lokalt</td></tr>
+      <tr><td>Etter reperfusjon</td><td>UFH, deretter LMWH og DOAK når pasienten er stabil</td><td>LMWH umiddelbart hvis ingen blødning (etter trombektomi: etter 60 min). Alternativt UFH</td><td>Metodebok er nærmere AHA (LMWH)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 class="seksjonstit">Spesielle grupper</h2>
+  <div class="tabell-wrap">
+  <table>
+    <thead><tr><th>Tema</th><th>St. Olav (EQS)</th><th>Metodebok (OUS)</th><th>Kommentar</th></tr></thead>
+    <tbody>
+      <tr><td>Gravide</td><td>LMWH (eventuelt UFH). Spesialistoppgave. Ikke DOAK eller warfarin</td><td>LMWH etter vekt tidlig i svangerskapet, gjennom svangerskapet og 6 uker etter fødsel, minst 3–6 mnd. Egen plan ved høy risiko og hjertestans (keisersnitt over 20 uker)</td><td>Metodebok er mer utfyllende</td></tr>
+      <tr><td>Kreft</td><td>Som pasienter uten kreft hvis ikke økt blødningsrisiko</td><td>LMWH ved hjernemetastaser og høy blødningsrisiko, DOAK ved lav risiko. Henvis til hematolog</td><td>AHA: DOAK kan vurderes ved hjernetumor (2b)</td></tr>
+      <tr><td>Antifosfolipidsyndrom</td><td>Warfarin</td><td>Warfarin, rådfør hematolog</td><td>Like</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 class="seksjonstit">Varighet, årsaksutredning og oppfølging</h2>
+  <div class="tabell-wrap">
+  <table>
+    <thead><tr><th>Tema</th><th>St. Olav (EQS)</th><th>Metodebok (OUS)</th><th>Kommentar</th></tr></thead>
+    <tbody>
+      <tr><td>Varighet</td><td>ESC-tabell over risikofaktorer: 3 mnd ved forbigående, langtid ved vedvarende eller ukjent årsak</td><td>3–6 mnd ved påvisbar årsak. Vedvarende ved ukjent årsak, residiv, kreft og APS</td><td>EQS er mer nyansert</td></tr>
+      <tr><td>Dose i forlenget fase</td><td>«Dosehalvering kan være et godt alternativ»</td><td>Apiksaban 5 mg × 2 i 6 mnd, deretter 2,5 mg × 2. Rivaroksaban 20 mg × 1 i 6 mnd, deretter 10 mg × 1</td><td>Metodebok bytter dose etter 6 mnd</td></tr>
+      <tr><td>Kreftutredning</td><td>«Evt. kreftscreening» i epikrisen. EQS for DVT har avgrenset utredning</td><td>Anamnese, undersøkelse, hemofec og blodprøver. CT og koloskopi ved mistanke</td><td>Begge er i tråd med AHA</td></tr>
+      <tr><td>Trombofili</td><td>EQS for DVT: under 40 år, uvanlig lokalisasjon, mistanke om APS</td><td>Uvanlig lokalisasjon eller svært omfattende trombose. JAK2 kan vurderes</td><td></td></tr>
+      <tr><td>Oppfølging</td><td>Fastlege etter 2–4 uker og etter 3 mnd</td><td>Hematologisk poliklinikk innen 3–6 mnd</td><td>AHA: kontakt innen 1 uke og kontroll innen 3 mnd</td></tr>
+      <tr><td>CTEPH/CTEPD</td><td>Obs i 3–24 mnd. Henvisning ved vedvarende dyspné</td><td>Ved symptomer &gt;3 mnd: ekko, V/Q, MR cor, CPET</td><td>Metodebok er mer konkret om utredning</td></tr>
+      <tr><td>Epikrise og pasientinformasjon</td><td>Detaljert: årsak, varighet, plan, p-piller frarådes</td><td>Ikke omtalt</td><td>EQS er bedre her</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 class="seksjonstit">Kilder</h2>
+  <div class="ressurs-grid">
+    <div class="ressurs"><strong>EQS 13970 Lungeemboli – sykdom, utredning, behandling og oppfølging</strong><span class="kilde">St. Olavs hospital, rev. 2.1 (2025). Tore Amundsen, godkjent av Eivind Brønstad</span></div>
+    <div class="ressurs"><strong>EQS 50719 Kateterbasert aspirasjon av lungeemboli</strong><span class="kilde">St. Olavs hospital, rev. 1.0 (2026). Nina Kirksæther Aalberg, Tommy Arild Hammer, Siv Marit Jonli</span></div>
+    <div class="ressurs"><strong>EQS 37226 Utredning, logistikk og behandling av DVT</strong><span class="kilde">St. Olavs hospital, rev. 2.3 (2026). Anne Sophie Von Krogh, Lars Erik Laugsand</span></div>
+    <div class="ressurs"><a href="https://metodebok.no/emne/nCgfDyy2/lungeemboli/indremedisin-(ous)" target="_blank" rel="noopener">Metodebok i indremedisin (OUS) – Lungeemboli</a><span class="kilde">v3.2, 12.12.2026. C. Nyvold, E. Qvikstad, N. Haagenrud Schultz, O. J. Grøtta</span></div>
+  </div>
+</div>
+
+<footer>
+  Lungemedisinsk avdeling, St. Olavs hospital · Ansvarlig: Håkon Olav Leira · Oppdatert desember 2026
+  <br><a href="../">Lungeemboli</a> · <a href="https://holeira.github.io/Fagressurser/">Fagressurser</a>
+</footer>
+</body>
+</html>
